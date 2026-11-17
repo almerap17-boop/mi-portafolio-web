@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portafolio | Almer Acu&ntilde;a Padilla</title>
+    <link rel="shortcut icon" href="iconos/computer.png">
+    <link href="./assets/dist/css/bootstrap.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/font-awesome.css">
+    <link rel="stylesheet" href="fonts.css">
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <style>
+        /* Cr�ticos para la carga de Muuri */
+        .grid { position: relative; opacity: 0; transition: opacity 0.5s ease-in; }
+        .grid.imagenes-cargadas { opacity: 1; }
+        .item { display: block; position: absolute; z-index: 1; }
+        .item.muuri-item-hidden { z-index: 0; }
+        .descripcion b { color: #2ecc71; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <section class="section-title">
+        <h1><b>Almer Acu&ntilde;a Padilla</b></h1>
+    </section>
+
+    <nav class="navegacion">
+        <div class="menu-container">
+            <button class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="menu-principal" id="menu-principal">
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#capitulo-1">Sobre m&iacute;</a></li>
+                <li><a href="#capitulo-2">Habilidades</a></li>
+                <li><a href="#capitulo-3">Portafolio</a></li>
+                <li><a href="#capitulo-4">Experiencia</a></li>
+                <li><a href="#capitulo-5">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="hero-section">
+        <div class="hero-overlay"></div>
+        <img src="img/1.jpg" alt="Almer Acu&ntilde;a - Ingeniero de Sistemas" class="hero-img">
+        
+        <section class="hero-content">
+            <h1>Ingeniero de Sistemas</h1>
+            <p>Especialista en Transformaci&oacute;n Digital & Arquitectura de Software.</p>
+            <div class="hero-badges">
+                <span><i class="fa fa-code"></i> FullStack</span>
+                <span><i class="fa fa-rocket"></i> Innovaci&oacute;n</span>
+                <span><i class="fa fa-terminal"></i> Seguridad IT</span>
+                <span><i class="fa fa-magic"></i> Prompt Engineer</span>
+            </div>
+        </section>
+    </div>
+
+    <div id="capitulo-1" class="container-section">
+        <div class="text-center">
+            <h2>Sobre m&iacute;</h2>
+            <hr class="separator">
+            <p class="description-text">Ingeniero serio, disciplinado y atento al detalle. Experto en transformar ecosistemas digitales y optimizar infraestructuras tecnol&oacute;gicas.</p>
+        </div>
+        <div class="cards-container">
+            <div class="card-personal"><img src="img/dinamico.jpg"><h4>Soy din&aacute;mico</h4><p>Fuerza de voluntad en cada proyecto.</p></div>
+            <div class="card-personal"><img src="img/innovador.jpg"><h4>Soy innovador</h4><p>Explorando soluciones donde otros no ven.</p></div>
+            <div class="card-personal"><img src="img/creativo.jpg"><h4>Soy creativo</h4><p>Autenticidad t&eacute;cnica y funcional.</p></div>
+            <div class="card-personal"><img src="img/ia_brain.jpg"><h4>Soy Estratega IA</h4><p>Ingenier&iacute;a de Prompts para soluciones avanzadas.</p></div>
+        </div>
+    </div>
+
+    <div id="capitulo-2" class="container-section text-center skills-section dark-variant">
+        <h2>Mis Habilidades</h2>
+        <hr class="separator">
+        <div class="skills-grid">
+            <img src="img/html5.png" alt="HTML5" title="HTML5"> 
+            <img src="img/css3.png" alt="CSS3">
+            <img src="img/js.png" alt="JavaScript"> 
+            <img src="img/php.png" alt="PHP">
+            <img src="img/java.png" alt="Java"> 
+            <img src="img/visual.png" alt="Visual Studio">
+            <img src="img/mysql.png" alt="MySQL"> 
+            <img src="img/sql.png" alt="SQL Server">
+            <img src="img/wordpress.png" alt="WordPress"> 
+            <img src="img/postgreSQL.png" alt="PostgreSQL">
+            <img src="img/react js.png" alt="React JS"> 
+            <img src="img/angular.png" alt="Angular">
+            <img src="img/ionic.png" alt="Ionic"> 
+            <img src="img/laravel.jpg" alt="Laravel">
+            <img src="img/ai_prompting.png" alt="Prompt Engineering" title="Prompt Engineering">
+        </div>
+    </div>
+
+    <div id="capitulo-3" class="contenedor portfolio-section">
+        <header class="text-center">
+            <div class="logo"><h2>Portafolio de &Eacute;lite</h2></div>
+            <div class="categorias" id="categorias">
+                <a href="#" class="activo" data-categoria="todos">Todos</a>
+                <a href="#" data-categoria="webs">Webs</a>
+                <a href="#" data-categoria="blogs">Blogs</a>
+                <a href="#" data-categoria="programas">Software</a>
+                <a href="#" data-categoria="apps">Apps</a>
+                <a href="#" data-categoria="ia">IA & Prompts</a>
+                <a href="#" data-categoria="certificados">Certificados</a>
+            </div>
+        </header>
+
+        <section class="grid" id="grid">
+            
+            <div class="item" data-categoria="ia" data-descripcion="<b>AI Prompting Workflow</b>: Optimizaci&oacute;n de procesos mediante IA Generativa.">
+                <div class="item-contenido video-container">
+                    <video autoplay muted loop class="portfolio-video" style="width:100%; display:block;">
+                        <source src="video/demo_prompts.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+
+            <div class="item" data-categoria="apps" data-descripcion="<b>AlmerBot</b>: Asistente inteligente personalizado.">
+                <div class="item-contenido"><img src="img/almerbot.jpg"></div>
+            </div>
+            <div class="item" data-categoria="apps" data-descripcion="Desarrollo de Aplicaci&oacute;n M&oacute;vil v1.">
+                <div class="item-contenido"><img src="img/app1.jpg"></div>
+            </div>
+            <div class="item" data-categoria="apps" data-descripcion="Desarrollo de Aplicaci&oacute;n M&oacute;vil v2.">
+                <div class="item-contenido"><img src="img/app2.jpg"></div>
+            </div>
+            <div class="item" data-categoria="apps" data-descripcion="<b>NeoCountries</b>: Enciclopedia geogr&aacute;fica en Play Store.">
+                <div class="item-contenido"><img src="img/app_neocountries.jpg"></div>
+            </div>
+
+            <div class="item" data-categoria="certificados" data-descripcion="Certificaci&oacute;n T&eacute;cnica 1.">
+                <div class="item-contenido"><img src="img/certificado1.png"></div>
+            </div>
+            <div class="item" data-categoria="certificados" data-descripcion="Certificaci&oacute;n T&eacute;cnica 2.">
+                <div class="item-contenido"><img src="img/certificado2.png"></div>
+            </div>
+            <div class="item" data-categoria="certificados" data-descripcion="Certificaci&oacute;n T&eacute;cnica 3.">
+                <div class="item-contenido"><img src="img/certificado3.png"></div>
+            </div>
+            <div class="item" data-categoria="certificados" data-descripcion="<b>Gestor de Innovaci&oacute;n</b> - Certificado Profesional.">
+                <div class="item-contenido"><img src="img/certificado_gestor_innovacion.jpg"></div>
+            </div>
+            <div class="item" data-categoria="certificados" data-descripcion="Certificado en Desarrollo de Software.">
+                <div class="item-contenido"><img src="img/desarrollo.jpg"></div>
+            </div>
+            <div class="item" data-categoria="certificados" data-descripcion="Fundamentos de Desarrollo de Apps M&oacute;viles.">
+                <div class="item-contenido"><img src="img/fundamentos_de_desarrollo_apps.jpg"></div>
+            </div>
+            <div class="item" data-categoria="certificados" data-descripcion="Certificaci&oacute;n Profesional en HTML5.">
+                <div class="item-contenido"><img src="img/HTML_certificate.jpg"></div>
+            </div>
+            <div class="item" data-categoria="certificados" data-descripcion="T&iacute;tulo Profesional de Ingenier&iacute;a.">
+                <div class="item-contenido"><img src="img/profesional.jpg"></div>
+            </div>
+            <div class="item" data-categoria="certificados" data-descripcion="Certificaci&oacute;n Avanzada en SQL Databases.">
+                <div class="item-contenido"><img src="img/SQL_certificate.jpg"></div>
+            </div>
+            <div class="item" data-categoria="certificados" data-descripcion="T&iacute;tulo de Tecn&oacute;logo en Sistemas.">
+                <div class="item-contenido"><img src="img/tecnologo.png"></div>
+            </div>
+
+            <div class="item" data-categoria="blogs" data-descripcion="<b>Cyber Pronto</b>: Innovaci&oacute;n y Noticias IT.">
+                <div class="item-contenido"><img src="img/cyber_pronto.jpg"></div>
+            </div>
+            <div class="item" data-categoria="blogs" data-descripcion="<b>Function AI</b>: Blog especializado en Inteligencia Artificial.">
+                <div class="item-contenido"><img src="img/function_ai.jpg"></div>
+            </div>
+            <div class="item" data-categoria="blogs" data-descripcion="<b>Riqueza Cotidiana</b>: Finanzas y Educaci&oacute;n.">
+                <div class="item-contenido"><img src="img/riqueza_cotidiana.jpg"></div>
+            </div>
+            <div class="item" data-categoria="blogs" data-descripcion="<b>Digital &Eacute;xito</b>: Estrategias de Marketing Digital.">
+                <div class="item-contenido"><img src="img/digital_exito.jpg"></div>
+            </div>
+
+            <div class="item" data-categoria="programas" data-descripcion="Gesti&oacute;n de Bases de Datos Relacionales.">
+                <div class="item-contenido"><img src="img/database.jpg"></div>
+            </div>
+            <div class="item" data-categoria="programas" data-descripcion="Software de Operaciones Aritm&eacute;ticas v1.">
+                <div class="item-contenido"><img src="img/programa1.png"></div>
+            </div>
+            <div class="item" data-categoria="programas" data-descripcion="Software de C&aacute;lculo Cronol&oacute;gico.">
+                <div class="item-contenido"><img src="img/programa2.png"></div>
+            </div>
+            <div class="item" data-categoria="programas" data-descripcion="Sistema de Control Escolar v1.">
+                <div class="item-contenido"><img src="img/programa3.jpg"></div>
+            </div>
+            <div class="item" data-categoria="programas" data-descripcion="Desarrollo de Software a Medida v4.">
+                <div class="item-contenido"><img src="img/programa4.jpg"></div>
+            </div>
+            <div class="item" data-categoria="programas" data-descripcion="Desarrollo de Software a Medida v5.">
+                <div class="item-contenido"><img src="img/programa5.jpg"></div>
+            </div>
+            <div class="item" data-categoria="programas" data-descripcion="Desarrollo de Software a Medida v6.">
+                <div class="item-contenido"><img src="img/programa6.jpg"></div>
+            </div>
+            <div class="item" data-categoria="programas" data-descripcion="Desarrollo de Software a Medida v7.">
+                <div class="item-contenido"><img src="img/programa7.jpg"></div>
+            </div>
+
+            <div class="item" data-categoria="webs" data-descripcion="<b>Lolas</b>: Plataforma de E-commerce.">
+                <div class="item-contenido"><img src="img/lolas.jpg"></div>
+            </div>
+            <div class="item" data-categoria="webs" data-descripcion="<b>Medilinea</b>: Portal de servicios de salud.">
+                <div class="item-contenido"><img src="img/medilinea.png"></div>
+            </div>
+            <div class="item" data-categoria="webs" data-descripcion="<b>Mexican Restaurant</b>: Web gastron&oacute;mica.">
+                <div class="item-contenido"><img src="img/mexican-restaurant.jpg"></div>
+            </div>
+            <div class="item" data-categoria="webs" data-descripcion="<b>Proserin Landing</b>: Caso de &Eacute;xito Empresarial.">
+                <div class="item-contenido"><img src="img/proserin_landing.jpg"></div>
+            </div>
+            <div class="item" data-categoria="webs" data-descripcion="<b>Sitecni</b>: Soluciones Tecnol&oacute;gicas.">
+                <div class="item-contenido"><img src="img/sitecni.png"></div>
+            </div>
+            <div class="item" data-categoria="webs" data-descripcion="<b>Tueris</b>: Plataforma web corporativa.">
+                <div class="item-contenido"><img src="img/tueris.jpg"></div>
+            </div>
+
+        </section>
+
+        <section class="overlay" id="overlay">
+            <div class="contenedor-img">
+                <button id="btn-cerrar-popup"><i class="fa fa-times"></i></button>
+                <img src="" alt="Vista Previa">
+            </div>
+            <p class="descripcion"></p>
+        </section>
+    </div>
+
+    <div id="capitulo-4" class="container-section text-center">
+        <h2>Trayectoria Profesional</h2>
+        <hr class="separator">
+        <div class="experience-grid">
+            <img src="img/lbh_colombia.jpg" class="imgExperiencia" alt="LBH Colombia">
+            <img src="img/compas.png" class="imgExperiencia" alt="Compas">
+            <img src="img/proserinlogo.png" class="imgExperiencia" alt="Proserin">
+            <img src="img/sitecnilogo.png" class="imgExperiencia" alt="Sitecni">
+            <img src="img/geneglogo.png" class="imgExperiencia" alt="Geneg">
+            <img src="img/heaven.jpg" class="imgExperiencia" alt="Heaven">
+        </div>
+    </div>
+
+    <div id="capitulo-5" class="contact-section">
+        <div class="contact-container">
+            <h2>Hablemos de Proyectos</h2>
+            <hr class="separator">
+            <div class="email-display">
+                <i class="fa fa-envelope"></i>
+                <a href="mailto:almer.acuna.ing@gmail.com">almerap17@gmail.com</a>
+            </div>
+            <div class="roles-container">
+                <label for="mis-cargos">Disponibilidad para Perfiles de Liderazgo:</label>
+                <select id="mis-cargos" class="form-control-select">
+                    <option value="">-- Selecciona un perfil profesional --</option>
+                    <option>Especialista en IA / Prompt Engineer Senior</option>
+                    <option>Director de Tecnolog&iacute;a (CTO)</option>
+                    <option>Director de TI / Chief Information Officer (CIO)</option>
+                    <option>Gerente de Transformaci&oacute;n Digital</option>
+                    <option>Coordinador de Infraestructura y Tecnolog&iacute;a</option>
+                    <option>L&iacute;der de Innovaci&oacute;n y Desarrollo (I+D+i)</option>
+                    <option>Jefe de Sistemas y Operaciones Digitales</option>
+                    <option>Coordinador de Tecnolog&iacute;as Educativas (EdTech)</option>
+                    <option>L&iacute;der de Investigaci&oacute;n Sennova / Investigador Senior</option>
+                    <option>Director de Proyectos de Software Acad&eacute;micos</option>
+                    <option>Arquitecto de Soluciones Cloud & Software</option>
+                    <option>Product Manager de Aplicaciones M&oacute;viles</option>
+                    <option>Consultor Senior en Seguridad Inform&aacute;tica</option>
+                    <option>Gerente de Proyectos TI (PMP/Agile)</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <p>System Architect: <b>Almer Acu&ntilde;a</b>. &copy; 2026. Colombia.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="https://unpkg.com/muuri@0.8.0/dist/muuri.min.js"></script>
+    <script src="js/portafolio.js"></script>
+
+    <script>
+        // L�gica del Men� Mobile
+        const hamburger = document.getElementById('hamburger');
+        const menu = document.getElementById('menu-principal');
+        const menuLinks = document.querySelectorAll('.menu-principal a');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            menu.classList.toggle('active');
+            document.body.style.overflow = menu.classList.contains('active') ? 'hidden' : 'auto';
+        });
+
+        menuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                menu.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            });
+        });
+    </script>
+</body>
+</html>

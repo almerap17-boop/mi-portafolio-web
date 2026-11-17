@@ -1,0 +1,157 @@
+/* --- ESTILOS MAESTROS ALMER ACUÑA: VERSIÓN FINAL ÉLITE --- */
+
+:root {
+    --primary: #1a2a3a;
+    --secondary: #34495E;
+    --accent: #2ecc71;
+    --dark: #0d1117;
+    --light: #f4f7f6;
+    --white: #ffffff;
+    --text-muted: #666;
+    --menu-bg: rgba(26, 42, 58, 0.98);
+    --transition: 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+* { box-sizing: border-box; }
+
+body { 
+    margin: 0; 
+    padding: 0; 
+    font-family: 'Segoe UI', system-ui, sans-serif; 
+    overflow-x: hidden; 
+    background: var(--light); 
+    color: #333; 
+}
+
+/* TITULAR SUPERIOR */
+.section-title { background: var(--white); padding: 15px 0; text-align: center; border-bottom: 1px solid #eee; }
+.section-title h1 { font-size: 20px; letter-spacing: 2px; color: var(--primary); text-transform: uppercase; margin: 0; }
+
+/* NAVEGACIÓN */
+.navegacion { background: var(--primary); position: sticky; top: 0; z-index: 1000; height: 65px; box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
+.menu-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: center; align-items: center; height: 100%; }
+.menu-principal { display: flex; list-style: none; padding: 0; margin: 0; }
+.menu-principal a { color: var(--white); padding: 22px 20px; display: block; text-decoration: none; text-transform: uppercase; font-size: 12px; font-weight: bold; transition: var(--transition); letter-spacing: 1px; }
+.menu-principal a:hover { color: var(--accent); }
+
+/* HERO SECTION */
+.hero-section { width: 100%; height: 85vh; position: relative; overflow: hidden; background: #000; display: flex; align-items: center; }
+.hero-img { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; filter: brightness(0.5) contrast(1.2); transition: transform 15s ease-out; z-index: 1; }
+.hero-section:hover .hero-img { transform: scale(1.1); }
+.hero-overlay { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.3) 100%); z-index: 2; }
+.hero-content { position: relative; z-index: 10; margin-left: 10%; background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border-left: 5px solid var(--accent); padding: 50px; max-width: 700px; border-radius: 0 15px 15px 0; }
+.hero-content h1 { color: var(--white); font-size: 45px; font-weight: 800; text-transform: uppercase; margin: 0; }
+.hero-content p { color: #ccc; font-size: 20px; margin: 15px 0; }
+.hero-badges { display: flex; gap: 12px; flex-wrap: wrap; }
+.hero-badges span { background: rgba(46, 204, 113, 0.15); color: var(--accent); padding: 6px 18px; border-radius: 30px; font-size: 11px; border: 1px solid var(--accent); font-weight: 700; }
+
+/* SECCIONES CONTENEDORAS */
+.container-section { padding: 100px 10%; background: var(--white); }
+.dark-variant { background: var(--primary); color: var(--white); }
+.separator { width: 60px; height: 5px; background: var(--accent); border: none; margin: 25px auto; border-radius: 10px; }
+.description-text { max-width: 800px; margin: 0 auto; font-size: 18px; color: var(--text-muted); text-align: center; }
+
+/* CARDS SOBRE MI */
+.cards-container { display: flex; justify-content: center; gap: 30px; margin-top: 50px; flex-wrap: wrap; }
+.card-personal { background: var(--white); padding: 30px; border-radius: 15px; width: 280px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); transition: var(--transition); text-align: center; }
+.card-personal:hover { transform: translateY(-10px); }
+.card-personal img { width: 80px; height: 80px; border-radius: 50%; margin-bottom: 20px; object-fit: cover; }
+
+/* SKILLS GRID */
+.skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 30px; justify-items: center; align-items: center; margin-top: 40px; }
+.skills-grid img { max-width: 60px; filter: grayscale(100%); transition: var(--transition); cursor: pointer; }
+.skills-grid img:hover { filter: grayscale(0%); transform: scale(1.2); }
+
+/* PORTAFOLIO (CENTRADO Y RESPONSIVE) */
+.contenedor { max-width: 1200px; margin: 0 auto; padding: 40px 20px; }
+.categorias { text-align: center; margin-bottom: 40px; }
+.categorias a { margin: 5px 10px; text-decoration: none; color: #777; font-weight: 600; padding: 8px 20px; border-radius: 5px; display: inline-block; transition: var(--transition); }
+.categorias a.activo { background: var(--accent); color: var(--white); }
+
+.grid { margin: 0 auto; width: 100%; position: relative; transition: opacity 0.5s ease-in; }
+.grid.imagenes-cargadas { opacity: 1; }
+.item { width: 25%; padding: 10px; display: block; }
+.item-contenido { border-radius: 12px; overflow: hidden; box-shadow: 0 15px 35px rgba(0,0,0,0.1); background: #fff; }
+.item-contenido img { width: 100%; cursor: pointer; transition: 0.5s; display: block; }
+.item-contenido:hover img { transform: scale(1.1); }
+
+/* OVERLAY LIGHTBOX */
+.overlay { position: fixed; top: 0; left: 0; background: rgba(0,0,0,0.9); width: 100%; height: 100vh; z-index: 2000; display: none; justify-content: center; align-items: center; flex-direction: column; padding: 20px; }
+.overlay.activo { display: flex; }
+.contenedor-img { position: relative; max-width: 100%; max-height: 80%; }
+.overlay img { max-width: 100%; max-height: 100%; border-radius: 10px; }
+.overlay .descripcion { color: #fff; margin-top: 20px; text-align: center; max-width: 600px; font-size: 18px; }
+#btn-cerrar-popup { position: absolute; top: -40px; right: 0; font-size: 30px; color: #fff; border: none; background: none; cursor: pointer; }
+
+/* EXPERIENCIA */
+.experience-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 50px; margin-top: 40px; }
+.imgExperiencia { max-width: 150px; height: auto; filter: grayscale(100%); opacity: 0.5; transition: 0.4s; }
+.imgExperiencia:hover { filter: grayscale(0%); opacity: 1; transform: scale(1.05); }
+
+/* CONTACTO */
+.contact-section { background: var(--dark); padding: 100px 20px; color: var(--white); text-align: center; }
+.contact-container { max-width: 650px; margin: 0 auto; background: rgba(255,255,255,0.02); padding: 40px; border-radius: 24px; border: 1px solid rgba(255,255,255,0.1); backdrop-filter: blur(20px); }
+.email-display { margin: 30px 0; padding: 20px; background: var(--accent); border-radius: 15px; box-shadow: 0 10px 40px rgba(46, 204, 113, 0.4); }
+.email-display a { color: var(--white); text-decoration: none; font-size: clamp(18px, 5vw, 24px); font-weight: 800; }
+.form-control-select { width: 100%; padding: 15px; background: #1c252e; color: white; border: 2px solid var(--accent); border-radius: 12px; font-size: 16px; margin-top: 10px; }
+
+/* FOOTER */
+.main-footer { background: #080a0c; color: #555; padding: 50px; text-align: center; font-size: 13px; border-top: 1px solid #111; }
+
+/* RESPONSIVE HAMBURGER */
+.hamburger { display: none; cursor: pointer; background: none; border: none; padding: 10px; z-index: 1100; }
+.hamburger span { display: block; width: 28px; height: 3px; background: var(--white); margin: 5px 0; transition: 0.4s; }
+
+/* MEDIA QUERIES ADAPTABILIDAD */
+@media (max-width: 1024px) {
+    .item { width: 33.33%; }
+}
+
+@media (max-width: 768px) {
+    .hamburger { display: block; position: absolute; right: 20px; top: 15px; }
+    .menu-principal { position: fixed; top: 0; left: 0; width: 100%; height: 100vh; background: var(--menu-bg); flex-direction: column; justify-content: center; align-items: center; clip-path: circle(0% at 90% 5%); transition: 0.6s; z-index: 1050; }
+    .menu-principal.active { clip-path: circle(150% at 90% 5%); }
+    .menu-principal a { font-size: 22px; margin: 15px 0; }
+    
+    .hero-content { margin: 0 5%; width: 90%; padding: 30px; text-align: center; border-left: none; border-top: 5px solid var(--accent); }
+    .hero-content h1 { font-size: 30px; }
+    
+    .item { width: 50%; }
+    .card-personal { width: 100%; }
+}
+
+@media (max-width: 480px) {
+    .item { width: 100%; }
+    .container-section { padding: 60px 5%; }
+}
+
+/* --- AJUSTES PARA INTEGRACIÓN IA Y VIDEO --- */
+
+/* Ajuste para 4 tarjetas en Sobre mí (Desktop) */
+@media (min-width: 1200px) {
+    .card-personal { width: calc(25% - 30px); }
+}
+
+/* Contenedor de Video en Portafolio */
+.video-container {
+    position: relative;
+    background: #000;
+    line-height: 0;
+}
+
+.portfolio-video {
+    width: 100%;
+    height: auto;
+    display: block;
+    filter: brightness(0.8);
+    transition: var(--transition);
+}
+
+.item-contenido:hover .portfolio-video {
+    filter: brightness(1);
+}
+
+/* Badge especial para Prompt Engineering */
+.hero-badges span i.fa-magic {
+    color: #f1c40f; /* Un dorado sutil para destacar la IA */
+}
