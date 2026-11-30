@@ -15,7 +15,7 @@
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
     <style>
         /* Críticos para la carga y orden de Muuri */
-        .grid { position: relative; opacity: 0; transition: opacity 0.45s ease-in; }
+        .grid { position: relative; opacity: 0; transition: opacity 0.35s ease-in; }
         .grid.imagenes-cargadas { opacity: 1; }
         .item { display: block; position: absolute; z-index: 1; }
         .item.muuri-item-hidden { z-index: 0; }
@@ -46,7 +46,7 @@
 
     <header class="hero-section">
         <div class="hero-overlay"></div>
-        <img src="img/hero-tech.png" alt="Entorno tecnológico y moderno de Almer Acuña - Ingeniero de Sistemas" class="hero-img">
+        <img src="img/hero-tech.png" alt="Entorno tecnológico y moderno de Almer Acuña - Ingeniero de Sistemas" class="hero-img" decoding="async" fetchpriority="high">
 
         <section class="hero-content" aria-label="Presentación profesional">
             <span class="hero-kicker hero-stagger hero-stagger-1">
@@ -81,28 +81,28 @@
         <div class="cards-container">
             <div class="card-personal">
                 <div class="card-avatar-ring">
-                    <img src="img/dinamico.jpg" alt="Disciplina y adaptación">
+                    <img src="img/dinamico.jpg" alt="Disciplina y adaptación" loading="lazy" decoding="async">
                 </div>
                 <h4>Disciplina y Adaptación</h4>
                 <p>Constancia, hábitos ordenados y facilidad para integrarme a dinámicas de oficina y estándares exigentes.</p>
             </div>
             <div class="card-personal">
                 <div class="card-avatar-ring">
-                    <img src="img/innovador.jpg" alt="Mejora y planificación">
+                    <img src="img/innovador.jpg" alt="Mejora y planificación" loading="lazy" decoding="async">
                 </div>
                 <h4>Orientación a Metas</h4>
                 <p>Enfoque práctico para resolver problemas operativos, planificar recursos y cumplir objetivos con criterio.</p>
             </div>
             <div class="card-personal">
                 <div class="card-avatar-ring">
-                    <img src="img/creativo.jpg" alt="Creación y contenido">
+                    <img src="img/creativo.jpg" alt="Creación y contenido" loading="lazy" decoding="async">
                 </div>
                 <h4>Criterio Creativo</h4>
                 <p>Diseño web, identidad visual, redacción y estructuración de soluciones digitales claras y funcionales.</p>
             </div>
             <div class="card-personal">
                 <div class="card-avatar-ring">
-                    <img src="img/ia_brain.jpg" alt="Automatización e IA">
+                    <img src="img/ia_brain.jpg" alt="Automatización e IA" loading="lazy" decoding="async">
                 </div>
                 <h4>IA Aplicada</h4>
                 <p>Uso estratégico de prompts, análisis de requisitos y automatización para ganar eficiencia operativa.</p>
@@ -231,7 +231,7 @@
 
             <div class="item" data-categoria="ia" data-descripcion="<b>Frutyork</b>: Catálogo y plataforma interactiva de jugos y pulpas naturales con filtros, fichas técnicas PDF y contacto directo. Desarrollado mediante levantamiento de requisitos con el cliente, análisis e interpretación de experiencia, con apoyo de IA + TypeScript / .tsx.">
                 <div class="item-contenido video-container">
-                    <video autoplay muted loop playsinline class="portfolio-video">
+                    <video autoplay muted loop playsinline preload="metadata" class="portfolio-video">
                         <source src="video/frutyork.mp4" type="video/mp4">
                     </video>
                     <span class="item-tag">Frutyork &bull; IA + TS / .tsx</span>
@@ -240,7 +240,7 @@
 
             <div class="item" data-categoria="ia" data-descripcion="<b>AI Prompting Workflow</b>: Optimización de procesos y redacción asistida mediante IA.">
                 <div class="item-contenido video-container">
-                    <video autoplay muted loop playsinline class="portfolio-video">
+                    <video autoplay muted loop playsinline preload="metadata" class="portfolio-video">
                         <source src="video/demo_prompts.mp4" type="video/mp4">
                     </video>
                     <span class="item-tag">IA &amp; Flujos</span>
@@ -249,245 +249,245 @@
 
             <div class="item" data-categoria="apps" data-descripcion="<b>AlmerBot</b>: Asistente inteligente personalizado para consultas y apoyo.">
                 <div class="item-contenido">
-                    <img src="img/almerbot.jpg" alt="AlmerBot">
+                    <img src="img/almerbot.jpg" alt="AlmerBot" loading="lazy" decoding="async">
                     <span class="item-tag">App / Asistente</span>
                 </div>
             </div>
             <div class="item" data-categoria="apps" data-descripcion="<b>Aplicación Móvil v1</b>: Diseño e implementación de interfaz móvil.">
                 <div class="item-contenido">
-                    <img src="img/app1.jpg" alt="Aplicación Móvil v1">
+                    <img src="img/app1.jpg" alt="Aplicación Móvil v1" loading="lazy" decoding="async">
                     <span class="item-tag">Aplicación Móvil</span>
                 </div>
             </div>
             <div class="item" data-categoria="apps" data-descripcion="<b>Aplicación Móvil v2</b>: Evolución de flujos y experiencia móvil.">
                 <div class="item-contenido">
-                    <img src="img/app2.jpg" alt="Aplicación Móvil v2">
+                    <img src="img/app2.jpg" alt="Aplicación Móvil v2" loading="lazy" decoding="async">
                     <span class="item-tag">Aplicación Móvil</span>
                 </div>
             </div>
             <div class="item" data-categoria="apps" data-descripcion="<b>NeoCountries</b>: Aplicación educativa en Google Play Store monetizada con Google AdMob.">
                 <div class="item-contenido">
-                    <img src="img/app_neocountries.jpg" alt="NeoCountries">
+                    <img src="img/app_neocountries.jpg" alt="NeoCountries" loading="lazy" decoding="async">
                     <span class="item-tag">Google Play / AdMob</span>
                 </div>
             </div>
 
             <div class="item" data-categoria="certificados" data-descripcion="<b>Ponente Universitario — X Feria de Emprendimiento y III Encuentro de Investigación</b>: Participación certificada por la Corporación Politécnico de la Costa Atlántica.">
                 <div class="item-contenido">
-                    <img src="img/cert-ponente-universitario_page-0001.jpg" alt="Certificado Ponente Universitario">
+                    <img src="img/cert-ponente-universitario_page-0001.jpg" alt="Certificado Ponente Universitario" loading="lazy" decoding="async">
                     <span class="item-tag">Ponencia</span>
                 </div>
             </div>
             <div class="item" data-categoria="certificados" data-descripcion="<b>Técnico en Sistemas (SENA)</b>: Formación técnica en sistemas y soporte.">
                 <div class="item-contenido">
-                    <img src="img/cert-sena-tecnico-sistemas_page-0001.jpg" alt="Técnico en Sistemas SENA">
+                    <img src="img/cert-sena-tecnico-sistemas_page-0001.jpg" alt="Técnico en Sistemas SENA" loading="lazy" decoding="async">
                     <span class="item-tag">SENA &bull; Técnico</span>
                 </div>
             </div>
             <div class="item" data-categoria="certificados" data-descripcion="<b>Mantenimiento Preventivo, Predictivo y Correctivo de Computadores (SENA)</b>: Formación técnica de 220 horas.">
                 <div class="item-contenido">
-                    <img src="img/cert-sena-mantenimiento-pc_page-0001.jpg" alt="Mantenimiento de Computadores SENA">
+                    <img src="img/cert-sena-mantenimiento-pc_page-0001.jpg" alt="Mantenimiento de Computadores SENA" loading="lazy" decoding="async">
                     <span class="item-tag">SENA &bull; Soporte TI</span>
                 </div>
             </div>
             <div class="item" data-categoria="certificados" data-descripcion="<b>Controles y Seguridad Informática (SENA)</b>: Formación complementaria de 40 horas.">
                 <div class="item-contenido">
-                    <img src="img/cert-sena-seguridad-informatica_page-0001.jpg" alt="Controles y Seguridad Informática SENA">
+                    <img src="img/cert-sena-seguridad-informatica_page-0001.jpg" alt="Controles y Seguridad Informática SENA" loading="lazy" decoding="async">
                     <span class="item-tag">SENA &bull; Seguridad</span>
                 </div>
             </div>
             <div class="item" data-categoria="certificados" data-descripcion="<b>NTC ISO 9000: Sistemas de Gestión de la Calidad (SENA)</b>: Fundamentos y requisitos (40 horas).">
                 <div class="item-contenido">
-                    <img src="img/cert-sena-iso-9000_page-0001.jpg" alt="NTC ISO 9000 SENA">
+                    <img src="img/cert-sena-iso-9000_page-0001.jpg" alt="NTC ISO 9000 SENA" loading="lazy" decoding="async">
                     <span class="item-tag">SENA &bull; ISO 9000</span>
                 </div>
             </div>
             <div class="item" data-categoria="certificados" data-descripcion="<b>English Dot Works Level 1 (SENA)</b>: Formación en inglés (60 horas).">
                 <div class="item-contenido">
-                    <img src="img/cert-sena-english-dot-works-1_page-0001.jpg" alt="English Dot Works Level 1 SENA">
+                    <img src="img/cert-sena-english-dot-works-1_page-0001.jpg" alt="English Dot Works Level 1 SENA" loading="lazy" decoding="async">
                     <span class="item-tag">SENA &bull; Inglés</span>
                 </div>
             </div>
             <div class="item" data-categoria="certificados" data-descripcion="<b>Emprendimiento Innovador (SENA)</b>: Formación en innovación y estructuración de iniciativas (40 horas).">
                 <div class="item-contenido">
-                    <img src="img/cert-sena-emprendimiento-innovador_page-0001.jpg" alt="Emprendimiento Innovador SENA">
+                    <img src="img/cert-sena-emprendimiento-innovador_page-0001.jpg" alt="Emprendimiento Innovador SENA" loading="lazy" decoding="async">
                     <span class="item-tag">SENA &bull; Innovación</span>
                 </div>
             </div>
             <div class="item" data-categoria="certificados" data-descripcion="<b>Salud Ocupacional (SENA)</b>: Formación en prevención y entornos laborales seguros (40 horas).">
                 <div class="item-contenido">
-                    <img src="img/cert-sena-salud-ocupacional_page-0001.jpg" alt="Salud Ocupacional SENA">
+                    <img src="img/cert-sena-salud-ocupacional_page-0001.jpg" alt="Salud Ocupacional SENA" loading="lazy" decoding="async">
                     <span class="item-tag">SENA &bull; SST</span>
                 </div>
             </div>
             <div class="item" data-categoria="certificados" data-descripcion="<b>Certificación Técnica 1</b>: Formación complementaria en sistemas y tecnología.">
                 <div class="item-contenido">
-                    <img src="img/certificado1.png" alt="Certificación Técnica 1">
+                    <img src="img/certificado1.png" alt="Certificación Técnica 1" loading="lazy" decoding="async">
                     <span class="item-tag">Certificado</span>
                 </div>
             </div>
             <div class="item" data-categoria="certificados" data-descripcion="<b>Certificación Técnica 2</b>: Formación complementaria en entorno digital.">
                 <div class="item-contenido">
-                    <img src="img/certificado2.png" alt="Certificación Técnica 2">
+                    <img src="img/certificado2.png" alt="Certificación Técnica 2" loading="lazy" decoding="async">
                     <span class="item-tag">Certificado</span>
                 </div>
             </div>
             <div class="item" data-categoria="certificados" data-descripcion="<b>Certificación Técnica 3</b>: Formación complementaria aplicada.">
                 <div class="item-contenido">
-                    <img src="img/certificado3.png" alt="Certificación Técnica 3">
+                    <img src="img/certificado3.png" alt="Certificación Técnica 3" loading="lazy" decoding="async">
                     <span class="item-tag">Certificado</span>
                 </div>
             </div>
             <div class="item" data-categoria="certificados" data-descripcion="<b>Gestor de Innovación</b>: Formación en gestión e innovación (CESI).">
                 <div class="item-contenido">
-                    <img src="img/certificado_gestor_innovacion.jpg" alt="Certificado Gestor de Innovación">
+                    <img src="img/certificado_gestor_innovacion.jpg" alt="Certificado Gestor de Innovación" loading="lazy" decoding="async">
                     <span class="item-tag">Innovación</span>
                 </div>
             </div>
             <div class="item" data-categoria="certificados" data-descripcion="<b>Desarrollo de Software</b>: Formación en estructuración y lógica de software.">
                 <div class="item-contenido">
-                    <img src="img/desarrollo.jpg" alt="Certificado Desarrollo de Software">
+                    <img src="img/desarrollo.jpg" alt="Certificado Desarrollo de Software" loading="lazy" decoding="async">
                     <span class="item-tag">Software</span>
                 </div>
             </div>
             <div class="item" data-categoria="certificados" data-descripcion="<b>Fundamentos de Desarrollo de Apps Móviles</b>: Seminario académico (60 h).">
                 <div class="item-contenido">
-                    <img src="img/fundamentos_de_desarrollo_apps.jpg" alt="Fundamentos de Desarrollo de Apps Móviles">
+                    <img src="img/fundamentos_de_desarrollo_apps.jpg" alt="Fundamentos de Desarrollo de Apps Móviles" loading="lazy" decoding="async">
                     <span class="item-tag">Móvil</span>
                 </div>
             </div>
             <div class="item" data-categoria="certificados" data-descripcion="<b>Certificación en HTML5</b>: Estructura y maquetación web.">
                 <div class="item-contenido">
-                    <img src="img/HTML_certificate.jpg" alt="Certificación HTML5">
+                    <img src="img/HTML_certificate.jpg" alt="Certificación HTML5" loading="lazy" decoding="async">
                     <span class="item-tag">Web</span>
                 </div>
             </div>
             <div class="item" data-categoria="certificados" data-descripcion="<b>Título Profesional</b>: Ingeniero de Sistemas.">
                 <div class="item-contenido">
-                    <img src="img/profesional.jpg" alt="Título Profesional Ingeniería de Sistemas">
+                    <img src="img/profesional.jpg" alt="Título Profesional Ingeniería de Sistemas" loading="lazy" decoding="async">
                     <span class="item-tag">Título Profesional</span>
                 </div>
             </div>
             <div class="item" data-categoria="certificados" data-descripcion="<b>SQL Databases</b>: Manejo y consulta de bases de datos.">
                 <div class="item-contenido">
-                    <img src="img/SQL_certificate.jpg" alt="Certificación SQL">
+                    <img src="img/SQL_certificate.jpg" alt="Certificación SQL" loading="lazy" decoding="async">
                     <span class="item-tag">Bases de Datos</span>
                 </div>
             </div>
             <div class="item" data-categoria="certificados" data-descripcion="<b>Tecnólogo en Sistemas</b>: Formación tecnológica superior.">
                 <div class="item-contenido">
-                    <img src="img/tecnologo.png" alt="Título Tecnólogo en Sistemas">
+                    <img src="img/tecnologo.png" alt="Título Tecnólogo en Sistemas" loading="lazy" decoding="async">
                     <span class="item-tag">Tecnología</span>
                 </div>
             </div>
 
             <div class="item" data-categoria="blogs" data-descripcion="<b>Cyber Pronto</b>: Contenidos sobre tecnología, ciberseguridad y herramientas digitales (monetizado con AdSense).">
                 <div class="item-contenido">
-                    <img src="img/cyber_pronto.jpg" alt="Cyber Pronto">
+                    <img src="img/cyber_pronto.jpg" alt="Cyber Pronto" loading="lazy" decoding="async">
                     <span class="item-tag">Blog Tech / AdSense</span>
                 </div>
             </div>
             <div class="item" data-categoria="blogs" data-descripcion="<b>Function AI</b>: Exploración y divulgación sobre Inteligencia Artificial.">
                 <div class="item-contenido">
-                    <img src="img/function_ai.jpg" alt="Function AI">
+                    <img src="img/function_ai.jpg" alt="Function AI" loading="lazy" decoding="async">
                     <span class="item-tag">Blog IA</span>
                 </div>
             </div>
             <div class="item" data-categoria="blogs" data-descripcion="<b>Riqueza Cotidiana</b>: Finanzas personales, organización y productividad.">
                 <div class="item-contenido">
-                    <img src="img/riqueza_cotidiana.jpg" alt="Riqueza Cotidiana">
+                    <img src="img/riqueza_cotidiana.jpg" alt="Riqueza Cotidiana" loading="lazy" decoding="async">
                     <span class="item-tag">Blog Finanzas</span>
                 </div>
             </div>
             <div class="item" data-categoria="blogs" data-descripcion="<b>Digital Éxito</b>: Estrategia digital y presencia en línea.">
                 <div class="item-contenido">
-                    <img src="img/digital_exito.jpg" alt="Digital Éxito">
+                    <img src="img/digital_exito.jpg" alt="Digital Éxito" loading="lazy" decoding="async">
                     <span class="item-tag">Blog Digital</span>
                 </div>
             </div>
 
             <div class="item" data-categoria="programas" data-descripcion="<b>Creación de Bases de Datos y Sistemas de Información</b>: Diseño, estructuración y consulta de información.">
                 <div class="item-contenido">
-                    <img src="img/database.jpg" alt="Gestión de Bases de Datos">
+                    <img src="img/database.jpg" alt="Gestión de Bases de Datos" loading="lazy" decoding="async">
                     <span class="item-tag">Datos y Sistemas</span>
                 </div>
             </div>
             <div class="item" data-categoria="programas" data-descripcion="<b>Algoritmo de Cálculo v1</b>: Solución algorítmica a problemas matemáticos y de cálculo.">
                 <div class="item-contenido">
-                    <img src="img/programa1.png" alt="Programa 1">
+                    <img src="img/programa1.png" alt="Programa 1" loading="lazy" decoding="async">
                     <span class="item-tag">Algoritmo / Cálculo</span>
                 </div>
             </div>
             <div class="item" data-categoria="programas" data-descripcion="<b>Algoritmo Cronológico</b>: Cálculo y control estructurado de tiempos.">
                 <div class="item-contenido">
-                    <img src="img/programa2.png" alt="Programa 2">
+                    <img src="img/programa2.png" alt="Programa 2" loading="lazy" decoding="async">
                     <span class="item-tag">Algoritmo / Tiempos</span>
                 </div>
             </div>
             <div class="item" data-categoria="programas" data-descripcion="<b>Sistema de Información Escolar v1</b>: Gestión y seguimiento de registros.">
                 <div class="item-contenido">
-                    <img src="img/programa3.jpg" alt="Programa 3">
+                    <img src="img/programa3.jpg" alt="Programa 3" loading="lazy" decoding="async">
                     <span class="item-tag">Sistema de Información</span>
                 </div>
             </div>
             <div class="item" data-categoria="programas" data-descripcion="<b>Prototipo a Medida v4</b>: Solución construida a partir de un problema o enunciado.">
                 <div class="item-contenido">
-                    <img src="img/programa4.jpg" alt="Programa 4">
+                    <img src="img/programa4.jpg" alt="Programa 4" loading="lazy" decoding="async">
                     <span class="item-tag">Prototipo / Software</span>
                 </div>
             </div>
             <div class="item" data-categoria="programas" data-descripcion="<b>Solución a Medida v5</b>: Interfaz y lógica de soporte.">
                 <div class="item-contenido">
-                    <img src="img/programa5.jpg" alt="Programa 5">
+                    <img src="img/programa5.jpg" alt="Programa 5" loading="lazy" decoding="async">
                     <span class="item-tag">Software</span>
                 </div>
             </div>
             <div class="item" data-categoria="programas" data-descripcion="<b>Solución a Medida v6</b>: Módulo funcional de trabajo.">
                 <div class="item-contenido">
-                    <img src="img/programa6.jpg" alt="Programa 6">
+                    <img src="img/programa6.jpg" alt="Programa 6" loading="lazy" decoding="async">
                     <span class="item-tag">Software</span>
                 </div>
             </div>
             <div class="item" data-categoria="programas" data-descripcion="<b>Solución a Medida v7</b>: Implementación práctica de herramienta.">
                 <div class="item-contenido">
-                    <img src="img/programa7.jpg" alt="Programa 7">
+                    <img src="img/programa7.jpg" alt="Programa 7" loading="lazy" decoding="async">
                     <span class="item-tag">Software</span>
                 </div>
             </div>
 
             <div class="item" data-categoria="webs" data-descripcion="<b>Lolas</b>: Aplicativo web comercial y catálogo digital.">
                 <div class="item-contenido">
-                    <img src="img/lolas.jpg" alt="Lolas">
+                    <img src="img/lolas.jpg" alt="Lolas" loading="lazy" decoding="async">
                     <span class="item-tag">Aplicativo Web</span>
                 </div>
             </div>
             <div class="item" data-categoria="webs" data-descripcion="<b>Medilínea</b>: Portal informativo y orientación de servicios.">
                 <div class="item-contenido">
-                    <img src="img/medilinea.png" alt="Medilínea">
+                    <img src="img/medilinea.png" alt="Medilínea" loading="lazy" decoding="async">
                     <span class="item-tag">Portal Web</span>
                 </div>
             </div>
             <div class="item" data-categoria="webs" data-descripcion="<b>Mexican Restaurant</b>: Sitio web gastronómico y carta digital.">
                 <div class="item-contenido">
-                    <img src="img/mexican-restaurant.jpg" alt="Mexican Restaurant">
+                    <img src="img/mexican-restaurant.jpg" alt="Mexican Restaurant" loading="lazy" decoding="async">
                     <span class="item-tag">Sitio Web</span>
                 </div>
             </div>
             <div class="item" data-categoria="webs" data-descripcion="<b>Proserin</b>: Presencia web y apoyo digital empresarial.">
                 <div class="item-contenido">
-                    <img src="img/proserin_landing.jpg" alt="Proserin Landing">
+                    <img src="img/proserin_landing.jpg" alt="Proserin Landing" loading="lazy" decoding="async">
                     <span class="item-tag">Corporativo</span>
                 </div>
             </div>
             <div class="item" data-categoria="webs" data-descripcion="<b>Sitecni</b>: Soluciones tecnológicas y soporte digital.">
                 <div class="item-contenido">
-                    <img src="img/sitecni.png" alt="Sitecni">
+                    <img src="img/sitecni.png" alt="Sitecni" loading="lazy" decoding="async">
                     <span class="item-tag">Tecnología</span>
                 </div>
             </div>
             <div class="item" data-categoria="webs" data-descripcion="<b>Tueris</b>: Plataforma web con enfoque institucional.">
                 <div class="item-contenido">
-                    <img src="img/tueris.jpg" alt="Tueris">
+                    <img src="img/tueris.jpg" alt="Tueris" loading="lazy" decoding="async">
                     <span class="item-tag">Plataforma Web</span>
                 </div>
             </div>
@@ -510,13 +510,13 @@
             Experiencia desarrollada en oficinas, empresas y proyectos reales apoyando sistemas, procesos, gestión y presencia digital.
         </p>
         <div class="experience-grid">
-            <div class="exp-card"><a href="https://goffay.com/" target="_blank" rel="noopener noreferrer"><img src="img/goffay-logo.png" class="imgExperiencia" alt="Goffay"></a><span>Goffay</span></div>
-            <div class="exp-card"><img src="img/lbh_colombia.jpg" class="imgExperiencia" alt="LBH Colombia"><span>LBH Colombia</span></div>
-            <div class="exp-card"><img src="img/compas.png" class="imgExperiencia" alt="Compas"><span>Compas</span></div>
-            <div class="exp-card"><img src="img/proserinlogo.png" class="imgExperiencia" alt="Proserin"><span>Proserin</span></div>
-            <div class="exp-card"><img src="img/sitecnilogo.png" class="imgExperiencia" alt="Sitecni"><span>Sitecni</span></div>
-            <div class="exp-card"><img src="img/geneglogo.png" class="imgExperiencia" alt="Geneg"><span>Geneg</span></div>
-            <div class="exp-card"><img src="img/heaven.jpg" class="imgExperiencia" alt="Heaven"><span>Heaven</span></div>
+            <div class="exp-card"><a href="https://goffay.com/" target="_blank" rel="noopener noreferrer"><img src="img/goffay-logo.png" class="imgExperiencia" alt="Goffay" loading="lazy" decoding="async"></a><span>Goffay</span></div>
+            <div class="exp-card"><img src="img/lbh_colombia.jpg" class="imgExperiencia" alt="LBH Colombia" loading="lazy" decoding="async"><span>LBH Colombia</span></div>
+            <div class="exp-card"><img src="img/compas.png" class="imgExperiencia" alt="Compas" loading="lazy" decoding="async"><span>Compas</span></div>
+            <div class="exp-card"><img src="img/proserinlogo.png" class="imgExperiencia" alt="Proserin" loading="lazy" decoding="async"><span>Proserin</span></div>
+            <div class="exp-card"><img src="img/sitecnilogo.png" class="imgExperiencia" alt="Sitecni" loading="lazy" decoding="async"><span>Sitecni</span></div>
+            <div class="exp-card"><img src="img/geneglogo.png" class="imgExperiencia" alt="Geneg" loading="lazy" decoding="async"><span>Geneg</span></div>
+            <div class="exp-card"><img src="img/heaven.jpg" class="imgExperiencia" alt="Heaven" loading="lazy" decoding="async"><span>Heaven</span></div>
         </div>
     </section>
 
