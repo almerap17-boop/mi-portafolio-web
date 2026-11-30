@@ -9,14 +9,34 @@ const grid = new Muuri('.grid', {
     layoutEasing: 'ease'
 });
 
-window.addEventListener('load', () => {
+function mostrarGrillaPortafolio() {
     const gridEl = document.getElementById('grid');
-
-    // Refresco de seguridad para evitar que las tarjetas se amontonen
     grid.refreshItems().layout();
     if (gridEl) {
         gridEl.classList.add('imagenes-cargadas');
     }
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+    mostrarGrillaPortafolio();
+    setTimeout(mostrarGrillaPortafolio, 350);
+});
+
+window.addEventListener('load', () => {
+    mostrarGrillaPortafolio();
+    setTimeout(mostrarGrillaPortafolio, 250);
+
+    // Reacomodar automáticamente cuando termine de cargar cada imagen o video
+    document.querySelectorAll('#grid img').forEach((img) => {
+        if (!img.complete) {
+            img.addEventListener('load', mostrarGrillaPortafolio);
+            img.addEventListener('error', mostrarGrillaPortafolio);
+        }
+    });
+
+    document.querySelectorAll('#grid video').forEach((vid) => {
+        vid.addEventListener('loadedmetadata', mostrarGrillaPortafolio);
+    });
 
     // --- LÓGICA DE FILTRADO ---
     const enlaces = document.querySelectorAll('#categorias a');
@@ -47,7 +67,6 @@ window.addEventListener('load', () => {
     const imgOverlay = document.querySelector('#overlay .contenedor-img img');
     const descOverlay = document.querySelector('#overlay .descripcion');
 
-    // Crear elemento de video dinámico dentro del overlay si no existe
     let videoOverlay = document.getElementById('overlay-video');
     if (!videoOverlay && contenedorImg) {
         videoOverlay = document.createElement('video');
@@ -79,6 +98,7 @@ window.addEventListener('load', () => {
             } else if (img && imgOverlay) {
                 if (videoOverlay) {
                     videoOverlay.pause();
+                    videoOverlay.removeAttribute('src');
                     videoOverlay.style.display = 'none';
                 }
                 imgOverlay.src = img.getAttribute('src');
