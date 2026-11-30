@@ -67,8 +67,8 @@
             <hr class="separator">
             <p class="description-text">
                 Ingeniero de Sistemas y Tecnólogo ADSI con experiencia en oficinas, soporte y administración de sistemas,
-                control de bases de datos, organización documental y aplicación práctica de Inteligencia Artificial para
-                optimizar tiempos, procesos y operaciones diarias.
+                creación de bases de datos, sistemas de información, aplicativos web, diseño de algoritmos y aplicación
+                práctica de Inteligencia Artificial para optimizar tiempos, procesos y operaciones diarias.
             </p>
         </div>
 
@@ -134,24 +134,61 @@
         <h2>Mis Habilidades y Herramientas</h2>
         <hr class="separator">
         <p class="description-text light-muted">
-            Tecnologías, plataformas y entornos que he utilizado y sigo aplicando en proyectos, administración y apoyo digital.
+            Herramientas, plataformas, APIs y canales digitales que manejo en proyectos propios, gestión y entornos de oficina.
         </p>
-        <div class="skills-grid">
-            <img src="img/html5.png" alt="HTML5" title="HTML5">
-            <img src="img/css3.png" alt="CSS3" title="CSS3">
-            <img src="img/js.png" alt="JavaScript" title="JavaScript">
-            <img src="img/php.png" alt="PHP" title="PHP">
-            <img src="img/java.png" alt="Java" title="Java">
-            <img src="img/visual.png" alt="Visual Studio" title="Visual Studio">
-            <img src="img/mysql.png" alt="MySQL" title="MySQL">
-            <img src="img/sql.png" alt="SQL Server" title="SQL Server">
-            <img src="img/wordpress.png" alt="WordPress" title="WordPress">
-            <img src="img/postgreSQL.png" alt="PostgreSQL" title="PostgreSQL">
-            <img src="img/react js.png" alt="React JS" title="React JS">
-            <img src="img/angular.png" alt="Angular" title="Angular">
-            <img src="img/ionic.png" alt="Ionic" title="Ionic">
-            <img src="img/laravel.jpg" alt="Laravel" title="Laravel">
-            <img src="img/ai_prompting.png" alt="IA y Prompting" title="IA y Prompting">
+
+        <div class="skill-tabs" id="skill-tabs" role="tablist" aria-label="Categorías de habilidades">
+            <button type="button" class="skill-tab activo" data-skill-cat="all">Todas</button>
+            <button type="button" class="skill-tab" data-skill-cat="cloud-apis">Cloud, Git &amp; APIs</button>
+            <button type="button" class="skill-tab" data-skill-cat="entornos-datos">Entornos, Web &amp; Datos</button>
+            <button type="button" class="skill-tab" data-skill-cat="ia-diseno">IA, Diseño &amp; Monetización</button>
+            <button type="button" class="skill-tab" data-skill-cat="redes-correo">Redes &amp; Comunicación</button>
+        </div>
+
+        <div class="skills-categories-grid" id="skills-categories-grid">
+            <div class="skill-group-card" data-skill-cat="cloud-apis">
+                <h3><i class="fa fa-code-fork"></i> Cloud, Git &amp; APIs</h3>
+                <ul>
+                    <li>Git y GitHub (creación de repositorios y control de versiones)</li>
+                    <li>Vercel (despliegue y alojamiento web)</li>
+                    <li>Consumo de APIs e integraciones</li>
+                    <li>Paddle (pagos y suscripciones)</li>
+                    <li>Resend (envío transaccional de correos)</li>
+                </ul>
+            </div>
+
+            <div class="skill-group-card" data-skill-cat="entornos-datos">
+                <h3><i class="fa fa-laptop"></i> Entornos, Web &amp; Datos</h3>
+                <ul>
+                    <li>Creación de algoritmos y prototipos a partir de un problema o enunciado, resaltando la solución de problemas matemáticos y de cálculo</li>
+                    <li>NetBeans y Java puro, junto con HTML5, CSS3, JavaScript, PHP y WordPress</li>
+                    <li>Visual Studio Code, Android Studio y Sublime Text 3</li>
+                    <li>Creación de bases de datos, sistemas de información y aplicativos web</li>
+                    <li>Supabase, MySQL, PostgreSQL y SQL Server</li>
+                </ul>
+            </div>
+
+            <div class="skill-group-card" data-skill-cat="ia-diseno">
+                <h3><i class="fa fa-magic"></i> IA, Diseño &amp; Monetización</h3>
+                <ul>
+                    <li>IA Generativa, Ingeniería de Prompts y automatización</li>
+                    <li>Canva (diseño visual, piezas y maquetación)</li>
+                    <li>Desarrollador oficial e independiente en Google Play Store (app NeoCountries monetizada con Google AdMob)</li>
+                    <li>Socio de Google AdSense con monetización activa en crecimientoeficiente.blogspot.com y cyberpronto.blogspot.com</li>
+                </ul>
+            </div>
+
+            <div class="skill-group-card" data-skill-cat="redes-correo">
+                <h3><i class="fa fa-share-alt"></i> Redes &amp; Comunicación</h3>
+                <p class="skill-group-note">
+                    Gestión a nivel de creación, publicación y seguridad para perfiles personales y empresariales:
+                </p>
+                <ul>
+                    <li>Facebook, Instagram, TikTok, YouTube, Pinterest y Reddit</li>
+                    <li>Discord, WhatsApp y Telegram</li>
+                    <li>Gmail, Outlook y Hotmail</li>
+                </ul>
+            </div>
         </div>
     </section>
 
@@ -201,10 +238,10 @@
                     <span class="item-tag">Aplicación Móvil</span>
                 </div>
             </div>
-            <div class="item" data-categoria="apps" data-descripcion="<b>NeoCountries</b>: Aplicación educativa y enciclopedia geográfica en Google Play.">
+            <div class="item" data-categoria="apps" data-descripcion="<b>NeoCountries</b>: Aplicación educativa en Google Play Store monetizada con Google AdMob.">
                 <div class="item-contenido">
                     <img src="img/app_neocountries.jpg" alt="NeoCountries">
-                    <span class="item-tag">Google Play</span>
+                    <span class="item-tag">Google Play / AdMob</span>
                 </div>
             </div>
 
@@ -269,10 +306,10 @@
                 </div>
             </div>
 
-            <div class="item" data-categoria="blogs" data-descripcion="<b>Cyber Pronto</b>: Contenidos sobre tecnología, herramientas digitales y ciberseguridad.">
+            <div class="item" data-categoria="blogs" data-descripcion="<b>Cyber Pronto</b>: Contenidos sobre tecnología, ciberseguridad y herramientas digitales (monetizado con AdSense).">
                 <div class="item-contenido">
                     <img src="img/cyber_pronto.jpg" alt="Cyber Pronto">
-                    <span class="item-tag">Blog Tech</span>
+                    <span class="item-tag">Blog Tech / AdSense</span>
                 </div>
             </div>
             <div class="item" data-categoria="blogs" data-descripcion="<b>Function AI</b>: Exploración y divulgación sobre Inteligencia Artificial.">
@@ -294,34 +331,34 @@
                 </div>
             </div>
 
-            <div class="item" data-categoria="programas" data-descripcion="<b>Gestión de Bases de Datos</b>: Organización y consulta de información estructurada.">
+            <div class="item" data-categoria="programas" data-descripcion="<b>Creación de Bases de Datos y Sistemas de Información</b>: Diseño, estructuración y consulta de información.">
                 <div class="item-contenido">
                     <img src="img/database.jpg" alt="Gestión de Bases de Datos">
-                    <span class="item-tag">Datos</span>
+                    <span class="item-tag">Datos y Sistemas</span>
                 </div>
             </div>
-            <div class="item" data-categoria="programas" data-descripcion="<b>Aplicación de Cálculo v1</b>: Herramienta práctica de operaciones.">
+            <div class="item" data-categoria="programas" data-descripcion="<b>Algoritmo de Cálculo v1</b>: Solución algorítmica a problemas matemáticos y de cálculo.">
                 <div class="item-contenido">
                     <img src="img/programa1.png" alt="Programa 1">
-                    <span class="item-tag">Utilidad</span>
+                    <span class="item-tag">Algoritmo / Cálculo</span>
                 </div>
             </div>
-            <div class="item" data-categoria="programas" data-descripcion="<b>Aplicación Cronológica</b>: Cálculo y control de tiempos.">
+            <div class="item" data-categoria="programas" data-descripcion="<b>Algoritmo Cronológico</b>: Cálculo y control estructurado de tiempos.">
                 <div class="item-contenido">
                     <img src="img/programa2.png" alt="Programa 2">
-                    <span class="item-tag">Utilidad</span>
+                    <span class="item-tag">Algoritmo / Tiempos</span>
                 </div>
             </div>
-            <div class="item" data-categoria="programas" data-descripcion="<b>Control Escolar v1</b>: Gestión y seguimiento de registros.">
+            <div class="item" data-categoria="programas" data-descripcion="<b>Sistema de Información Escolar v1</b>: Gestión y seguimiento de registros.">
                 <div class="item-contenido">
                     <img src="img/programa3.jpg" alt="Programa 3">
-                    <span class="item-tag">Sistema</span>
+                    <span class="item-tag">Sistema de Información</span>
                 </div>
             </div>
-            <div class="item" data-categoria="programas" data-descripcion="<b>Solución a Medida v4</b>: Desarrollo orientado a flujos específicos.">
+            <div class="item" data-categoria="programas" data-descripcion="<b>Prototipo a Medida v4</b>: Solución construida a partir de un problema o enunciado.">
                 <div class="item-contenido">
                     <img src="img/programa4.jpg" alt="Programa 4">
-                    <span class="item-tag">Software</span>
+                    <span class="item-tag">Prototipo / Software</span>
                 </div>
             </div>
             <div class="item" data-categoria="programas" data-descripcion="<b>Solución a Medida v5</b>: Interfaz y lógica de soporte.">
@@ -343,10 +380,10 @@
                 </div>
             </div>
 
-            <div class="item" data-categoria="webs" data-descripcion="<b>Lolas</b>: Proyecto web comercial y catálogo digital.">
+            <div class="item" data-categoria="webs" data-descripcion="<b>Lolas</b>: Aplicativo web comercial y catálogo digital.">
                 <div class="item-contenido">
                     <img src="img/lolas.jpg" alt="Lolas">
-                    <span class="item-tag">Web / E-commerce</span>
+                    <span class="item-tag">Aplicativo Web</span>
                 </div>
             </div>
             <div class="item" data-categoria="webs" data-descripcion="<b>Medilínea</b>: Portal informativo y orientación de servicios.">
