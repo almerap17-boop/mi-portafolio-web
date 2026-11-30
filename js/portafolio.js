@@ -1,4 +1,4 @@
-// Inicialización de Muuri
+// InicializaciÃ³n de Muuri
 const grid = new Muuri('.grid', {
     layout: {
         fillGaps: false,
@@ -10,68 +10,117 @@ const grid = new Muuri('.grid', {
 });
 
 window.addEventListener('load', () => {
-    // Refresco de seguridad para evitar que las imágenes se amontonen
-    grid.refreshItems().layout();
-    document.getElementById('grid').classList.add('imagenes-cargadas');
+    const gridEl = document.getElementById('grid');
 
-    // --- LÓGICA DE FILTRADO ---
+    // Refresco de seguridad para evitar que las tarjetas se amontonen
+    grid.refreshItems().layout();
+    if (gridEl) {
+        gridEl.classList.add('imagenes-cargadas');
+    }
+
+    // --- LÃ“GICA DE FILTRADO ---
     const enlaces = document.querySelectorAll('#categorias a');
     enlaces.forEach((elemento) => {
         elemento.addEventListener('click', (evento) => {
             evento.preventDefault();
-            
-            // UI: Cambiar clase activa
-            enlaces.forEach((enlace) => enlace.classList.remove('activo'));
-            evento.target.classList.add('activo');
 
-            // Filtro: Usar el atributo data-categoria
-            const categoria = evento.target.getAttribute('data-categoria');
-            
+            enlaces.forEach((enlace) => enlace.classList.remove('activo'));
+            elemento.classList.add('activo');
+
+            const categoria = elemento.getAttribute('data-categoria');
+
             if (categoria === 'todos') {
                 grid.filter('[data-categoria]');
             } else {
                 grid.filter(`[data-categoria="${categoria}"]`);
             }
+
+            setTimeout(() => {
+                grid.refreshItems().layout();
+            }, 120);
         });
     });
 
-    // --- LÓGICA DEL OVERLAY (LIGHTBOX) ---
+    // --- LÃ“GICA DEL OVERLAY (LIGHTBOX PARA IMÃGENES Y VIDEO) ---
     const overlay = document.getElementById('overlay');
-    const imgOverlay = document.querySelector('#overlay img');
+    const contenedorImg = document.querySelector('#overlay .contenedor-img');
+    const imgOverlay = document.querySelector('#overlay .contenedor-img img');
     const descOverlay = document.querySelector('#overlay .descripcion');
 
-    document.querySelectorAll('.grid .item img').forEach((elemento) => {
-        elemento.addEventListener('click', () => {
-            const ruta = elemento.getAttribute('src');
-            // Obtener descripción desde el atributo data-descripcion del padre .item
-            const descripcion = elemento.closest('.item').getAttribute('data-descripcion');
-            
-            overlay.classList.add('activo');
-            imgOverlay.src = ruta;
+    // Crear elemento de video dinÃ¡mico dentro del overlay si no existe
+    let videoOverlay = document.getElementById('overlay-video');
+    if (!videoOverlay && contenedorImg) {
+        videoOverlay = document.createElement('video');
+        videoOverlay.id = 'overlay-video';
+        videoOverlay.controls = true;
+        videoOverlay.autoplay = true;
+        videoOverlay.loop = true;
+        videoOverlay.style.maxWidth = '100%';
+        videoOverlay.style.maxHeight = '75vh';
+        videoOverlay.style.borderRadius = '10px';
+        videoOverlay.style.display = 'none';
+        contenedorImg.appendChild(videoOverlay);
+    }
+
+    document.querySelectorAll('.grid .item').forEach((item) => {
+        const contenido = item.querySelector('.item-contenido');
+        if (!contenido) return;
+
+        contenido.addEventListener('click', () => {
+            const descripcion = item.getAttribute('data-descripcion') || '';
+            const img = contenido.querySelector('img');
+            const videoSource = contenido.querySelector('video source');
+
+            if (videoSource && videoOverlay) {
+                if (imgOverlay) imgOverlay.style.display = 'none';
+                videoOverlay.src = videoSource.getAttribute('src');
+                videoOverlay.style.display = 'block';
+                videoOverlay.play().catch(() => {});
+            } else if (img && imgOverlay) {
+                if (videoOverlay) {
+                    videoOverlay.pause();
+                    videoOverlay.style.display = 'none';
+                }
+                imgOverlay.src = img.getAttribute('src');
+                imgOverlay.alt = img.getAttribute('alt') || 'Vista Previa';
+                imgOverlay.style.display = 'block';
+            }
+
             descOverlay.innerHTML = descripcion;
-            
-            // Bloqueo de scroll
+            overlay.classList.add('activo');
             document.body.style.overflow = 'hidden';
         });
     });
 
-    // Cerrar Popup
     const cerrarPopup = () => {
         overlay.classList.remove('activo');
         document.body.style.overflow = 'auto';
+        if (videoOverlay) {
+            videoOverlay.pause();
+            videoOverlay.removeAttribute('src');
+            videoOverlay.style.display = 'none';
+        }
     };
 
-    document.getElementById('btn-cerrar-popup').addEventListener('click', cerrarPopup);
-    
-    // Cerrar al hacer click fuera de la imagen
+    const btnCerrar = document.getElementById('btn-cerrar-popup');
+    if (btnCerrar) {
+        btnCerrar.addEventListener('click', cerrarPopup);
+    }
+
     overlay.addEventListener('click', (evento) => {
         if (evento.target.id === 'overlay') {
             cerrarPopup();
         }
     });
+
+    document.addEventListener('keydown', (evento) => {
+        if (evento.key === 'Escape' && overlay.classList.contains('activo')) {
+            cerrarPopup();
+        }
+    });
 });
 
-// Forzar reacomodo al cambiar tamaño de ventana (Giro de móvil)
+// Forzar reacomodo al cambiar tamaÃ±o de ventana o giro de mÃ³vil
 window.addEventListener('resize', () => {
     grid.refreshItems().layout();
 });
