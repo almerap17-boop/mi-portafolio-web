@@ -173,6 +173,52 @@ h2 {
 .menu-principal a:hover { color: #67e8f9; }
 .menu-principal a:hover::after { transform: scaleX(1); }
 
+/* BOTÓN DESCARGAR HV EN MENÚ PRINCIPAL */
+.menu-principal .nav-cv-item {
+    display: flex;
+    align-items: center;
+    margin-left: 8px;
+}
+
+.menu-principal a.nav-cv-btn {
+    padding: 8px 15px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, rgba(34, 211, 151, 0.16) 0%, rgba(56, 189, 248, 0.16) 100%);
+    border: 1px solid rgba(52, 211, 153, 0.55);
+    color: #a7f3d0;
+    font-size: 11.5px;
+    letter-spacing: 0.9px;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    line-height: 1.2;
+}
+
+.menu-principal a.nav-cv-btn::after {
+    display: none;
+}
+
+.menu-principal a.nav-cv-btn:hover {
+    background: linear-gradient(135deg, #22d397 0%, #38bdf8 100%);
+    border-color: transparent;
+    color: #051610;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px rgba(34, 211, 151, 0.28);
+}
+
+@media (max-width: 768px) {
+    .menu-principal .nav-cv-item {
+        margin-left: 0;
+        margin-top: 14px;
+    }
+
+    .menu-principal a.nav-cv-btn {
+        font-size: 15px;
+        padding: 12px 22px;
+        margin: 0;
+    }
+}
+
 /* HERO SECTION SIN RECUADRO: TEXTOS ORDENADOS Y JUSTIFICADOS SOBRE LA IMAGEN */
 .hero-section {
     width: 100%;
