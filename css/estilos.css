@@ -1,958 +1,544 @@
-/* --- ESTILOS MAESTROS ALMER ACUÑA: EDICIÓN TECH EJECUTIVA --- */
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portafolio de Almer De Jesús Acuña Padilla — Ingeniero de Sistemas | Soporte TI, Sistemas y Automatización con IA. Soledad / Barranquilla, Atlántico.">
+    <title>Portafolio Profesional | Almer De Jesús Acuña Padilla — Ingeniero de Sistemas</title>
+    <link rel="shortcut icon" href="iconos/computer.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link href="./assets/dist/css/bootstrap.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/font-awesome.css">
+    <link rel="stylesheet" href="fonts.css">
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <style>
+        /* Críticos para la carga y orden de Muuri */
+        .grid { position: relative; opacity: 0; transition: opacity 0.35s ease-in; }
+        .grid.imagenes-cargadas { opacity: 1; }
+        .item { display: block; position: absolute; z-index: 1; }
+        .item.muuri-item-hidden { z-index: 0; }
+        .descripcion b { color: #38e89c; font-weight: 700; }
+    </style>
+</head>
+<body>
 
-:root {
-    --primary: #0f1c2e;
-    --secondary: #1e3552;
-    --accent: #22d397;
-    --accent-cyan: #38bdf8;
-    --accent-indigo: #818cf8;
-    --accent-dark: #16a374;
-    --dark: #070d16;
-    --light: #f3f7fa;
-    --white: #ffffff;
-    --text-muted: #526375;
-    --menu-bg: rgba(11, 20, 34, 0.98);
-    --transition: 0.28s cubic-bezier(0.22, 1, 0.36, 1);
-    --font-display: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif;
-    --font-body: 'Inter', 'Segoe UI', system-ui, sans-serif;
-    --font-mono: 'JetBrains Mono', monospace;
-}
+    <section class="section-title">
+        <h1><b>Almer De Jesús Acuña Padilla</b></h1>
+    </section>
 
-* { box-sizing: border-box; }
+    <nav class="navegacion" aria-label="Navegación principal">
+        <div class="menu-container">
+            <button class="hamburger" id="hamburger" aria-label="Abrir o cerrar menú">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="menu-principal" id="menu-principal">
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#capitulo-1">Sobre mí</a></li>
+                <li><a href="#capitulo-2">Habilidades</a></li>
+                <li><a href="#capitulo-3">Portafolio</a></li>
+                <li><a href="#capitulo-4">Experiencia</a></li>
+                <li><a href="#capitulo-5">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
 
-html {
-    scroll-behavior: smooth;
-    scrollbar-width: thin;
-    scrollbar-color: #22d397 #0b1422;
-}
+    <header class="hero-section">
+        <div class="hero-overlay"></div>
+        <img src="img/hero-tech.png" alt="Entorno tecnológico de Almer De Jesús Acuña Padilla - Ingeniero de Sistemas" class="hero-img" decoding="async" fetchpriority="high">
 
-:focus-visible {
-    outline: 2px solid var(--accent-cyan);
-    outline-offset: 2px;
-}
+        <section class="hero-content" aria-label="Presentación profesional">
+            <span class="hero-kicker hero-stagger hero-stagger-1">
+                <i class="fa fa-microchip"></i> Soledad / Barranquilla &bull; Remoto o presencial
+            </span>
+            <h1 class="hero-stagger hero-stagger-2">Ingeniero de Sistemas</h1>
+            <p class="hero-lead hero-stagger hero-stagger-3">
+                Soporte TI, sistemas, bases de datos y automatización con IA.
+            </p>
+            <div class="hero-cta hero-stagger hero-stagger-4">
+                <a href="#capitulo-3" class="btn-hero-primary">
+                    <i class="fa fa-folder-open"></i> Ver proyectos
+                </a>
+                <a href="#capitulo-5" class="btn-hero-secondary">
+                    <i class="fa fa-envelope"></i> Contacto
+                </a>
+            </div>
+        </section>
+    </header>
 
-/* BARRA LATERAL DE SCROLL */
-::-webkit-scrollbar {
-    width: 11px;
-    height: 11px;
-}
+    <section id="capitulo-1" class="container-section about-section">
+        <div class="text-center about-header">
+            <span class="section-eyebrow">Perfil Profesional</span>
+            <h2>Sobre mí</h2>
+            <hr class="separator">
+            <p class="description-text about-lead">
+                Ingeniero de Sistemas y Tecnólogo ADSI enfocado en soporte técnico y de sistemas, mesa de ayuda,
+                administración de sistemas internos, control y calidad de bases de datos, gestión documental,
+                seguimiento de procesos, digitación y gestión administrativa. Rápida adaptación, orden, precisión y
+                facilidad para enseñar. Manejo práctico de Excel (tablas, formularios, fórmulas e importación/extracción de datos),
+                herramientas de oficina, IA aplicada, ingeniería de prompts, creación de bots y automatización de procesos
+                en entornos presenciales o remotos.
+            </p>
+        </div>
 
-::-webkit-scrollbar-track {
-    background: linear-gradient(180deg, #080f1a 0%, #0e1a2d 100%);
-    border-left: 1px solid rgba(56, 189, 248, 0.12);
-}
+        <div class="cards-container">
+            <div class="card-personal">
+                <div class="card-avatar-ring">
+                    <img src="img/dinamico.jpg" alt="Disciplina y adaptación" loading="lazy" decoding="async">
+                </div>
+                <h4>Disciplina y Adaptación</h4>
+                <p>Constancia, hábitos ordenados y rápida integración a equipos TI y dinámicas de oficina.</p>
+            </div>
+            <div class="card-personal">
+                <div class="card-avatar-ring">
+                    <img src="img/innovador.jpg" alt="Precisión y planificación" loading="lazy" decoding="async">
+                </div>
+                <h4>Orientación a Metas</h4>
+                <p>Resolución práctica de incidencias, trazabilidad de registros y cumplimiento de entregables.</p>
+            </div>
+            <div class="card-personal">
+                <div class="card-avatar-ring">
+                    <img src="img/creativo.jpg" alt="Desarrollo web y sistemas" loading="lazy" decoding="async">
+                </div>
+                <h4>Arquitectura Web</h4>
+                <p>Implementación de sitios WordPress, interfaces funcionales y mantenimiento de plataformas.</p>
+            </div>
+            <div class="card-personal">
+                <div class="card-avatar-ring">
+                    <img src="img/ia_brain.jpg" alt="Automatización e IA" loading="lazy" decoding="async">
+                </div>
+                <h4>IA Aplicada</h4>
+                <p>Ingeniería de prompts, asistentes y automatización para reducir tiempos operativos.</p>
+            </div>
+        </div>
 
-::-webkit-scrollbar-thumb {
-    border-radius: 999px;
-    border: 2px solid #09111e;
-    background: linear-gradient(180deg, #22d397 0%, #38bdf8 50%, #818cf8 100%);
-    background-size: 100% 220%;
-    animation: scrollFlow 5s ease infinite;
-    box-shadow: 0 0 10px rgba(56, 189, 248, 0.35);
-}
+        <div class="pillars-box">
+            <h3>Aporte Directo en Entornos Corporativos y de Oficina</h3>
+            <div class="pillars-grid">
+                <div class="pillar-item">
+                    <i class="fa fa-check-circle"></i>
+                    <div>
+                        <strong>Soporte y Estabilidad TI</strong>
+                        <span>Atención de primer y segundo nivel, tickets, usuarios y continuidad operativa.</span>
+                    </div>
+                </div>
+                <div class="pillar-item">
+                    <i class="fa fa-check-circle"></i>
+                    <div>
+                        <strong>Bases de Datos y Control</strong>
+                        <span>Validación de información, reportes en Excel y gestión documental.</span>
+                    </div>
+                </div>
+                <div class="pillar-item">
+                    <i class="fa fa-check-circle"></i>
+                    <div>
+                        <strong>Automatización con IA</strong>
+                        <span>Estandarización de flujos, prompts técnicos y asistentes de apoyo operativo.</span>
+                    </div>
+                </div>
+                <div class="pillar-item">
+                    <i class="fa fa-check-circle"></i>
+                    <div>
+                        <strong>Despliegue y Trazabilidad</strong>
+                        <span>Git/GitHub, Vercel, cPanel, Zoho Mail e integración de APIs.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-::-webkit-scrollbar-thumb:hover {
-    background: linear-gradient(180deg, #38e8ab 0%, #60c5fa 50%, #a5b4fc 100%);
-    box-shadow: 0 0 14px rgba(34, 211, 151, 0.55);
-}
+    <section id="capitulo-2" class="container-section text-center skills-section dark-variant">
+        <h2>Mis Habilidades y Herramientas</h2>
+        <hr class="separator">
+        <p class="description-text light-muted">
+            Capacidades técnicas, soporte TI, bases de datos, herramientas de oficina y automatización alineadas con mi hoja de vida.
+        </p>
 
-@keyframes scrollFlow {
-    0% { background-position: 0% 0%; }
-    50% { background-position: 0% 100%; }
-    100% { background-position: 0% 0%; }
-}
+        <div class="skill-tabs" id="skill-tabs" role="tablist" aria-label="Categorías de habilidades">
+            <button type="button" class="skill-tab activo" data-skill-cat="all" aria-selected="true">Todas</button>
+            <button type="button" class="skill-tab" data-skill-cat="soporte-nube" aria-selected="false">Soporte TI, Nube y APIs</button>
+            <button type="button" class="skill-tab" data-skill-cat="datos-web" aria-selected="false">Datos, Procesos y Web</button>
+            <button type="button" class="skill-tab" data-skill-cat="ia-ofimatica" aria-selected="false">Ofimática, IA y Comercio Electrónico</button>
+            <button type="button" class="skill-tab" data-skill-cat="correo-comunicacion" aria-selected="false">Correo y Comunicación</button>
+        </div>
 
-@keyframes heroDrift {
-    0% { transform: scale(1.02) translate3d(0, 0, 0); }
-    50% { transform: scale(1.06) translate3d(-0.8%, -0.5%, 0); }
-    100% { transform: scale(1.02) translate3d(0, 0, 0); }
-}
+        <div class="skills-categories-grid" id="skills-categories-grid">
+            <div class="skill-group-card" data-skill-cat="soporte-nube">
+                <h3><i class="fa fa-code-fork"></i> Soporte TI, Nube y APIs</h3>
+                <ul>
+                    <li>Soporte TI, soporte técnico, atención de incidencias, mesa de ayuda y apoyo a usuarios</li>
+                    <li>Git y GitHub (repositorios y control de versiones)</li>
+                    <li>Vercel (despliegue y alojamiento web)</li>
+                    <li>Administración y configuración de cPanel</li>
+                    <li>Zoho Mail a nivel de usuario y administrador y correos corporativos</li>
+                    <li>Consumo de APIs e integraciones (Wompi, PayPal, Stripe, Paddle, Resend)</li>
+                </ul>
+            </div>
 
-@keyframes fadeUpSmooth {
-    from {
-        opacity: 0;
-        transform: translateY(14px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
+            <div class="skill-group-card" data-skill-cat="datos-web">
+                <h3><i class="fa fa-laptop"></i> Datos, Procesos y Web</h3>
+                <ul>
+                    <li>Calidad de datos, validación, digitación, gestión documental y seguimiento de procesos</li>
+                    <li>Algoritmos, prototipos y resolución de problemas matemáticos y de cálculo</li>
+                    <li>TypeScript / .tsx, HTML5, CSS3, JavaScript, PHP y WordPress</li>
+                    <li>Visual Studio Code, Android Studio, NetBeans/Java y Sublime Text 3</li>
+                    <li>Bases de datos y sistemas de información: SQL, MySQL, PostgreSQL, SQL Server y Supabase</li>
+                </ul>
+            </div>
 
-@media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    .hero-img,
-    ::-webkit-scrollbar-thumb { animation: none; }
-    .hero-stagger {
-        opacity: 1;
-        animation: none;
-    }
-}
+            <div class="skill-group-card" data-skill-cat="ia-ofimatica">
+                <h3><i class="fa fa-magic"></i> Ofimática, IA y Comercio Electrónico</h3>
+                <ul>
+                    <li>Excel (tablas, formularios, fórmulas, filtros, reportes e importación/extracción desde bases de datos; apoyo con macros según requerimiento)</li>
+                    <li>IA Generativa, Ingeniería de Prompts, asistentes y automatización de procesos</li>
+                    <li>Tiendas virtuales: WordPress/WooCommerce, Shopify y PrestaShop</li>
+                    <li>Publicación en Google Play Store (NeoCountries) y diseño de apoyo en Canva</li>
+                </ul>
+            </div>
 
-body {
-    margin: 0;
-    padding: 0;
-    font-family: var(--font-body);
-    font-size: 16px;
-    overflow-x: hidden;
-    background: var(--light);
-    color: #1e293b;
-    line-height: 1.65;
-    -webkit-font-smoothing: antialiased;
-}
+            <div class="skill-group-card" data-skill-cat="correo-comunicacion">
+                <h3><i class="fa fa-share-alt"></i> Correo y Comunicación</h3>
+                <p class="skill-group-note">Canales de operación, documentación y divulgación técnica:</p>
+                <ul>
+                    <li>Zoho Mail, Gmail, Outlook y Hotmail</li>
+                    <li>Reportes y coordinación técnica con equipos y clientes</li>
+                    <li>Divulgación tecnológica en Cyber Pronto</li>
+                </ul>
+            </div>
+        </div>
+    </section>
 
-h1, h2, h3, h4 {
-    font-family: var(--font-display);
-    letter-spacing: -0.02em;
-}
+    <section id="capitulo-3" class="contenedor portfolio-section">
+        <header class="text-center">
+            <div class="logo"><h2>Portafolio de Proyectos y Evidencias</h2></div>
+            <p class="portfolio-subtitle">
+                Desarrollos propios, plataformas web, bases de datos, soluciones con IA y respaldos académicos.
+            </p>
+            <div class="categorias" id="categorias">
+                <a href="#" class="activo" data-categoria="todos">Todos</a>
+                <a href="#" data-categoria="webs">Webs</a>
+                <a href="#" data-categoria="blogs">Blog</a>
+                <a href="#" data-categoria="programas">Software y BD</a>
+                <a href="#" data-categoria="apps">Aplicaciones</a>
+                <a href="#" data-categoria="ia">IA y Web</a>
+                <a href="#" data-categoria="certificados">Certificados</a>
+            </div>
+        </header>
 
-h2 {
-    font-size: clamp(28px, 3.2vw, 38px);
-    font-weight: 800;
-    color: var(--primary);
-    margin: 0;
-}
+        <section class="grid" id="grid">
 
-.dark-variant h2,
-.contact-section h2 {
-    color: var(--white);
-}
+            <div class="item" data-categoria="ia" data-descripcion="<b>Frutyork</b>: Catálogo y plataforma interactiva de jugos y pulpas naturales con filtros, fichas técnicas en PDF y contacto directo (IA y TypeScript / .tsx).">
+                <div class="item-contenido video-container">
+                    <video autoplay muted loop playsinline preload="metadata" class="portfolio-video">
+                        <source src="video/frutyork.mp4" type="video/mp4">
+                    </video>
+                    <span class="item-tag">Frutyork &bull; IA y Web</span>
+                </div>
+            </div>
 
-/* TITULAR SUPERIOR */
-.section-title {
-    background: linear-gradient(90deg, #ffffff 0%, #f4f9fc 50%, #ffffff 100%);
-    padding: 15px 12px;
-    text-align: center;
-    border-bottom: 1px solid #e2ebf2;
-}
-.section-title h1 {
-    font-size: clamp(16px, 2.4vw, 19px);
-    letter-spacing: 3px;
-    color: var(--primary);
-    text-transform: uppercase;
-    margin: 0;
-    font-weight: 800;
-}
+            <div class="item" data-categoria="apps" data-descripcion="<b>NeoCountries</b>: Aplicación educativa publicada en Google Play Store.">
+                <div class="item-contenido">
+                    <img src="img/app_neocountries.jpg" alt="NeoCountries" loading="lazy" decoding="async">
+                    <span class="item-tag">Google Play Store</span>
+                </div>
+            </div>
+            <div class="item" data-categoria="apps" data-descripcion="<b>AlmerBot</b>: Asistente inteligente personalizado para consultas y apoyo operativo.">
+                <div class="item-contenido">
+                    <img src="img/almerbot.jpg" alt="AlmerBot" loading="lazy" decoding="async">
+                    <span class="item-tag">Asistente</span>
+                </div>
+            </div>
+            <div class="item" data-categoria="apps" data-descripcion="<b>Aplicación Móvil v1</b>: Diseño e implementación de interfaz móvil.">
+                <div class="item-contenido">
+                    <img src="img/app1.jpg" alt="Aplicación Móvil v1" loading="lazy" decoding="async">
+                    <span class="item-tag">Aplicación Móvil</span>
+                </div>
+            </div>
+            <div class="item" data-categoria="apps" data-descripcion="<b>Aplicación Móvil v2</b>: Evolución de flujos y experiencia móvil.">
+                <div class="item-contenido">
+                    <img src="img/app2.jpg" alt="Aplicación Móvil v2" loading="lazy" decoding="async">
+                    <span class="item-tag">Aplicación Móvil</span>
+                </div>
+            </div>
 
-/* NAVEGACIÓN */
-.navegacion {
-    background: rgba(11, 20, 34, 0.94);
-    backdrop-filter: blur(12px);
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    height: 66px;
-    border-bottom: 1px solid rgba(56, 189, 248, 0.16);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
-    transition: box-shadow 0.25s ease;
-}
-.navegacion.navegacion--scrolled {
-    box-shadow: 0 8px 24px rgba(4, 10, 20, 0.34);
-}
-.menu-container {
-    max-width: 1200px;
-    margin: 0 auto;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100%;
-}
-.menu-principal {
-    display: flex;
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    gap: 6px;
-}
-.menu-principal a {
-    color: #e2ecf5;
-    padding: 21px 18px;
-    display: block;
-    text-decoration: none;
-    text-transform: uppercase;
-    font-family: var(--font-display);
-    font-size: 12px;
-    font-weight: 700;
-    transition: var(--transition);
-    letter-spacing: 1.3px;
-    position: relative;
-}
-.menu-principal a::after {
-    content: "";
-    position: absolute;
-    left: 18px;
-    right: 18px;
-    bottom: 12px;
-    height: 2px;
-    border-radius: 999px;
-    background: linear-gradient(90deg, var(--accent), var(--accent-cyan));
-    transform: scaleX(0);
-    transition: transform 0.28s ease;
-}
-.menu-principal a:hover { color: #67e8f9; }
-.menu-principal a:hover::after { transform: scaleX(1); }
+            <div class="item" data-categoria="webs" data-descripcion="<b>Proserin</b>: Maquetación, presencia web y apoyo digital empresarial.">
+                <div class="item-contenido">
+                    <img src="img/proserin_landing.jpg" alt="Proserin" loading="lazy" decoding="async">
+                    <span class="item-tag">Corporativo</span>
+                </div>
+            </div>
+            <div class="item" data-categoria="webs" data-descripcion="<b>Sitecni</b>: Soluciones tecnológicas y soporte digital.">
+                <div class="item-contenido">
+                    <img src="img/sitecni.png" alt="Sitecni" loading="lazy" decoding="async">
+                    <span class="item-tag">Tecnología</span>
+                </div>
+            </div>
+            <div class="item" data-categoria="webs" data-descripcion="<b>Lolas</b>: Aplicativo web comercial y catálogo digital.">
+                <div class="item-contenido">
+                    <img src="img/lolas.jpg" alt="Lolas" loading="lazy" decoding="async">
+                    <span class="item-tag">Aplicativo Web</span>
+                </div>
+            </div>
+            <div class="item" data-categoria="webs" data-descripcion="<b>Tueris</b>: Plataforma web con enfoque institucional.">
+                <div class="item-contenido">
+                    <img src="img/tueris.jpg" alt="Tueris" loading="lazy" decoding="async">
+                    <span class="item-tag">Plataforma Web</span>
+                </div>
+            </div>
+            <div class="item" data-categoria="webs" data-descripcion="<b>Medilínea</b>: Portal informativo y orientación de servicios.">
+                <div class="item-contenido">
+                    <img src="img/medilinea.png" alt="Medilínea" loading="lazy" decoding="async">
+                    <span class="item-tag">Portal Web</span>
+                </div>
+            </div>
+            <div class="item" data-categoria="webs" data-descripcion="<b>Mexican Restaurant</b>: Sitio web gastronómico y carta digital.">
+                <div class="item-contenido">
+                    <img src="img/mexican-restaurant.jpg" alt="Mexican Restaurant" loading="lazy" decoding="async">
+                    <span class="item-tag">Sitio Web</span>
+                </div>
+            </div>
 
-/* PORTADA LIMPIA Y DIRECTA */
-.hero-section {
-    width: 100%;
-    min-height: 70vh;
-    position: relative;
-    overflow: hidden;
-    background: #060c16;
-    display: flex;
-    align-items: center;
-    padding: 64px 0;
-}
-.hero-img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    position: absolute;
-    inset: 0;
-    filter: brightness(0.48) contrast(1.08) saturate(1.05);
-    animation: heroDrift 24s ease-in-out infinite;
-    will-change: transform;
-    z-index: 1;
-}
-.hero-overlay {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(95deg,
-        rgba(5, 11, 20, 0.92) 0%,
-        rgba(8, 18, 34, 0.78) 52%,
-        rgba(5, 11, 20, 0.34) 100%);
-    z-index: 2;
-}
-.hero-content {
-    position: relative;
-    z-index: 10;
-    margin-left: 7%;
-    padding: 8px 0 8px 28px;
-    max-width: 720px;
-    border-left: 3px solid #22d397;
-}
+            <div class="item" data-categoria="programas" data-descripcion="<b>Creación de Bases de Datos y Sistemas de Información</b>: Diseño, estructuración y consulta SQL.">
+                <div class="item-contenido">
+                    <img src="img/database.jpg" alt="Gestión de Bases de Datos" loading="lazy" decoding="async">
+                    <span class="item-tag">Datos y Sistemas</span>
+                </div>
+            </div>
+            <div class="item" data-categoria="programas" data-descripcion="<b>Algoritmo de Cálculo v1</b>: Solución algorítmica a problemas matemáticos y de cálculo.">
+                <div class="item-contenido">
+                    <img src="img/programa1.png" alt="Programa 1" loading="lazy" decoding="async">
+                    <span class="item-tag">Algoritmo / Cálculo</span>
+                </div>
+            </div>
+            <div class="item" data-categoria="programas" data-descripcion="<b>Algoritmo Cronológico</b>: Cálculo y control estructurado de tiempos.">
+                <div class="item-contenido">
+                    <img src="img/programa2.png" alt="Programa 2" loading="lazy" decoding="async">
+                    <span class="item-tag">Algoritmo / Tiempos</span>
+                </div>
+            </div>
+            <div class="item" data-categoria="programas" data-descripcion="<b>Sistema de Información Escolar v1</b>: Gestión y seguimiento de registros.">
+                <div class="item-contenido">
+                    <img src="img/programa3.jpg" alt="Programa 3" loading="lazy" decoding="async">
+                    <span class="item-tag">Sistema de Información</span>
+                </div>
+            </div>
+            <div class="item" data-categoria="programas" data-descripcion="<b>Prototipo a Medida v4</b>: Solución construida a partir de un problema o enunciado.">
+                <div class="item-contenido">
+                    <img src="img/programa4.jpg" alt="Programa 4" loading="lazy" decoding="async">
+                    <span class="item-tag">Prototipo / Software</span>
+                </div>
+            </div>
+            <div class="item" data-categoria="programas" data-descripcion="<b>Solución a Medida v5</b>: Interfaz y lógica de soporte.">
+                <div class="item-contenido">
+                    <img src="img/programa5.jpg" alt="Programa 5" loading="lazy" decoding="async">
+                    <span class="item-tag">Software</span>
+                </div>
+            </div>
+            <div class="item" data-categoria="programas" data-descripcion="<b>Solución a Medida v6</b>: Módulo funcional de trabajo.">
+                <div class="item-contenido">
+                    <img src="img/programa6.jpg" alt="Programa 6" loading="lazy" decoding="async">
+                    <span class="item-tag">Software</span>
+                </div>
+            </div>
+            <div class="item" data-categoria="programas" data-descripcion="<b>Solución a Medida v7</b>: Implementación práctica de herramienta.">
+                <div class="item-contenido">
+                    <img src="img/programa7.jpg" alt="Programa 7" loading="lazy" decoding="async">
+                    <span class="item-tag">Software</span>
+                </div>
+            </div>
 
-.hero-stagger {
-    opacity: 0;
-    animation: fadeUpSmooth 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-.hero-stagger-1 { animation-delay: 0.05s; }
-.hero-stagger-2 { animation-delay: 0.14s; }
-.hero-stagger-3 { animation-delay: 0.24s; }
-.hero-stagger-4 { animation-delay: 0.34s; }
+            <div class="item" data-categoria="blogs" data-descripcion="<b>Cyber Pronto</b>: Blog propio sobre tecnología, ciberseguridad y herramientas digitales.">
+                <div class="item-contenido">
+                    <img src="img/cyber_pronto.jpg" alt="Cyber Pronto" loading="lazy" decoding="async">
+                    <span class="item-tag">Blog Tecnológico</span>
+                </div>
+            </div>
 
-.hero-kicker {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    font-family: var(--font-mono);
-    font-size: 11px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.09em;
-    color: #7dd3fc;
-    background: rgba(8, 18, 34, 0.78);
-    border: 1px solid rgba(125, 211, 252, 0.38);
-    padding: 6px 14px;
-    border-radius: 999px;
-    margin-bottom: 16px;
-}
-.hero-content h1 {
-    font-family: var(--font-display);
-    background: linear-gradient(95deg, #ffffff 0%, #e0f2fe 62%, #6ee7b7 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-    font-size: clamp(34px, 4.6vw, 52px);
-    font-weight: 800;
-    text-transform: uppercase;
-    margin: 0;
-    line-height: 1.1;
-}
-.hero-lead {
-    color: #e2ecf5;
-    font-size: clamp(16.5px, 1.9vw, 19.5px);
-    font-weight: 400;
-    margin: 16px 0 28px;
-    max-width: 560px;
-    line-height: 1.6;
-}
+            <div class="item" data-categoria="certificados" data-descripcion="<b>Título Profesional</b>: Ingeniero de Sistemas.">
+                <div class="item-contenido">
+                    <img src="img/profesional.jpg" alt="Título Profesional Ingeniería de Sistemas" loading="lazy" decoding="async">
+                    <span class="item-tag">Título Profesional</span>
+                </div>
+            </div>
+            <div class="item" data-categoria="certificados" data-descripcion="<b>Tecnólogo en Sistemas (ADSI)</b>: Formación tecnológica superior.">
+                <div class="item-contenido">
+                    <img src="img/tecnologo.png" alt="Título Tecnólogo en Sistemas" loading="lazy" decoding="async">
+                    <span class="item-tag">Tecnología</span>
+                </div>
+            </div>
+            <div class="item" data-categoria="certificados" data-descripcion="<b>Desarrollo de Software</b>: Formación en estructuración y lógica de software.">
+                <div class="item-contenido">
+                    <img src="img/desarrollo.jpg" alt="Certificado Desarrollo de Software" loading="lazy" decoding="async">
+                    <span class="item-tag">Software</span>
+                </div>
+            </div>
+            <div class="item" data-categoria="certificados" data-descripcion="<b>Ponente Universitario — X Feria de Emprendimiento y III Encuentro de Investigación</b>: Participación certificada por PCA.">
+                <div class="item-contenido">
+                    <img src="img/cert-ponente-universitario_page-0001.jpg" alt="Certificado Ponente Universitario" loading="lazy" decoding="async">
+                    <span class="item-tag">Ponencia</span>
+                </div>
+            </div>
+            <div class="item" data-categoria="certificados" data-descripcion="<b>Técnico en Sistemas (SENA)</b>: Formación técnica en sistemas y soporte.">
+                <div class="item-contenido">
+                    <img src="img/cert-sena-tecnico-sistemas_page-0001.jpg" alt="Técnico en Sistemas SENA" loading="lazy" decoding="async">
+                    <span class="item-tag">SENA &bull; Técnico</span>
+                </div>
+            </div>
+            <div class="item" data-categoria="certificados" data-descripcion="<b>Mantenimiento Preventivo, Predictivo y Correctivo de Computadores (SENA)</b>: 220 horas.">
+                <div class="item-contenido">
+                    <img src="img/cert-sena-mantenimiento-pc_page-0001.jpg" alt="Mantenimiento de Computadores SENA" loading="lazy" decoding="async">
+                    <span class="item-tag">SENA &bull; Soporte TI</span>
+                </div>
+            </div>
+            <div class="item" data-categoria="certificados" data-descripcion="<b>Controles y Seguridad Informática (SENA)</b>: 40 horas.">
+                <div class="item-contenido">
+                    <img src="img/cert-sena-seguridad-informatica_page-0001.jpg" alt="Controles y Seguridad Informática SENA" loading="lazy" decoding="async">
+                    <span class="item-tag">SENA &bull; Seguridad</span>
+                </div>
+            </div>
+            <div class="item" data-categoria="certificados" data-descripcion="<b>NTC ISO 9000: Sistemas de Gestión de la Calidad (SENA)</b>: 40 horas.">
+                <div class="item-contenido">
+                    <img src="img/cert-sena-iso-9000_page-0001.jpg" alt="NTC ISO 9000 SENA" loading="lazy" decoding="async">
+                    <span class="item-tag">SENA &bull; ISO 9000</span>
+                </div>
+            </div>
+            <div class="item" data-categoria="certificados" data-descripcion="<b>SQL Databases</b>: Manejo y consulta de bases de datos.">
+                <div class="item-contenido">
+                    <img src="img/SQL_certificate.jpg" alt="Certificación SQL" loading="lazy" decoding="async">
+                    <span class="item-tag">Bases de Datos</span>
+                </div>
+            </div>
+            <div class="item" data-categoria="certificados" data-descripcion="<b>Certificación en HTML5</b>: Estructura y maquetación web.">
+                <div class="item-contenido">
+                    <img src="img/HTML_certificate.jpg" alt="Certificación HTML5" loading="lazy" decoding="async">
+                    <span class="item-tag">Web</span>
+                </div>
+            </div>
+            <div class="item" data-categoria="certificados" data-descripcion="<b>Fundamentos de Desarrollo de Aplicaciones Móviles</b>: Seminario académico (60 h).">
+                <div class="item-contenido">
+                    <img src="img/fundamentos_de_desarrollo_apps.jpg" alt="Fundamentos de Desarrollo de Aplicaciones Móviles" loading="lazy" decoding="async">
+                    <span class="item-tag">Móvil</span>
+                </div>
+            </div>
+            <div class="item" data-categoria="certificados" data-descripcion="<b>Gestor de Innovación</b>: Formación en gestión e innovación (CESI).">
+                <div class="item-contenido">
+                    <img src="img/certificado_gestor_innovacion.jpg" alt="Certificado Gestor de Innovación" loading="lazy" decoding="async">
+                    <span class="item-tag">Innovación</span>
+                </div>
+            </div>
 
-.hero-cta {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-.btn-hero-primary,
-.btn-hero-secondary {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 12px 22px;
-    border-radius: 999px;
-    font-family: var(--font-display);
-    font-size: 14px;
-    font-weight: 700;
-    text-decoration: none;
-    transition: var(--transition);
-}
-.btn-hero-primary {
-    background: linear-gradient(135deg, #22d397 0%, #10b981 100%);
-    color: #051610;
-    border: 1px solid transparent;
-    box-shadow: 0 10px 24px rgba(16, 185, 129, 0.32);
-}
-.btn-hero-primary:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 14px 28px rgba(34, 211, 151, 0.42);
-    color: #04120d;
-}
-.btn-hero-secondary {
-    background: rgba(15, 28, 46, 0.85);
-    color: #f1f5f9;
-    border: 1px solid rgba(125, 211, 252, 0.55);
-}
-.btn-hero-secondary:hover {
-    background: rgba(56, 189, 248, 0.18);
-    border-color: #7dd3fc;
-    color: #ffffff;
-    transform: translateY(-2px);
-}
+        </section>
 
-/* SECCIONES CONTENEDORAS */
-.container-section {
-    padding: 92px 8%;
-    background: var(--white);
-}
-.about-section {
-    background: linear-gradient(180deg, #ffffff 0%, #f7faff 65%, #f2f6fb 100%);
-    position: relative;
-}
-.section-eyebrow {
-    display: inline-block;
-    font-family: var(--font-mono);
-    font-size: 11.5px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
-    color: #0284c7;
-    background: rgba(14, 165, 233, 0.1);
-    border: 1px solid rgba(14, 165, 233, 0.22);
-    padding: 4px 12px;
-    border-radius: 999px;
-    margin-bottom: 10px;
-}
-.dark-variant {
-    background: linear-gradient(160deg, #0d192c 0%, #13243d 100%);
-    color: var(--white);
-}
-.separator {
-    width: 72px;
-    height: 4px;
-    background: linear-gradient(90deg, var(--accent), var(--accent-cyan));
-    border: none;
-    margin: 18px auto 26px;
-    border-radius: 999px;
-}
-.description-text {
-    max-width: 820px;
-    margin: 0 auto;
-    font-size: 17px;
-    color: var(--text-muted);
-    text-align: center;
-}
-.about-lead {
-    max-width: 800px;
-    font-size: 16.8px;
-    line-height: 1.76;
-    color: #334155;
-    text-align: left;
-}
-.description-text.light-muted { color: #cbd5e1; }
+        <section class="overlay" id="overlay">
+            <div class="contenedor-img">
+                <button id="btn-cerrar-popup" aria-label="Cerrar vista previa"><i class="fa fa-times"></i></button>
+                <img src="" alt="Vista Previa">
+            </div>
+            <p class="descripcion"></p>
+        </section>
+    </section>
 
-/* CARDS SOBRE MÍ */
-.cards-container {
-    display: flex;
-    justify-content: center;
-    gap: 24px;
-    margin-top: 46px;
-    flex-wrap: wrap;
-}
-.card-personal {
-    background: var(--white);
-    padding: 32px 24px;
-    border-radius: 18px;
-    width: 265px;
-    border: 1px solid #e2e8f0;
-    box-shadow: 0 12px 30px rgba(15, 28, 46, 0.06);
-    transition: var(--transition);
-    text-align: center;
-    position: relative;
-    overflow: hidden;
-}
-.card-personal::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 3px;
-    background: linear-gradient(90deg, #22d397, #38bdf8, #818cf8);
-    opacity: 0.75;
-    transition: opacity 0.3s ease;
-}
-.card-personal:hover {
-    transform: translateY(-7px);
-    border-color: rgba(56, 189, 248, 0.45);
-    box-shadow: 0 18px 38px rgba(15, 28, 46, 0.1);
-}
-.card-personal:hover::before { opacity: 1; }
-.card-avatar-ring {
-    width: 88px;
-    height: 88px;
-    border-radius: 50%;
-    padding: 3px;
-    margin: 0 auto 18px;
-    background: linear-gradient(135deg, #22d397, #38bdf8, #818cf8);
-    box-shadow: 0 8px 20px rgba(56, 189, 248, 0.22);
-}
-.card-personal img {
-    width: 100%;
-    height: 100%;
-    border-radius: 50%;
-    object-fit: cover;
-    display: block;
-    border: 2px solid var(--white);
-}
-.card-personal h4 {
-    color: var(--primary);
-    font-size: 18px;
-    font-weight: 700;
-    margin-bottom: 10px;
-}
-.card-personal p {
-    color: var(--text-muted);
-    font-size: 14.2px;
-    line-height: 1.6;
-    margin: 0;
-}
+    <section id="capitulo-4" class="container-section text-center experience-section">
+        <h2>Trayectoria y Entornos Laborales</h2>
+        <hr class="separator">
+        <p class="description-text">
+            Experiencia en empresas, soporte técnico, administración de sistemas, desarrollo web y procesos.
+        </p>
+        <div class="experience-grid">
+            <div class="exp-card"><a href="https://goffay.com/" target="_blank" rel="noopener noreferrer"><img src="img/goffay-logo.png" class="imgExperiencia" alt="Goffay" loading="lazy" decoding="async"></a><span>Goffay</span></div>
+            <div class="exp-card"><img src="img/lbh_colombia.jpg" class="imgExperiencia" alt="LBH Colombia" loading="lazy" decoding="async"><span>LBH Colombia</span></div>
+            <div class="exp-card"><img src="img/compas.png" class="imgExperiencia" alt="Compas" loading="lazy" decoding="async"><span>Compas</span></div>
+            <div class="exp-card"><img src="img/proserinlogo.png" class="imgExperiencia" alt="Proserin" loading="lazy" decoding="async"><span>Proserin</span></div>
+            <div class="exp-card"><img src="img/sitecnilogo.png" class="imgExperiencia" alt="Sitecni" loading="lazy" decoding="async"><span>Sitecni</span></div>
+            <div class="exp-card"><img src="img/geneglogo.png" class="imgExperiencia" alt="Geneg" loading="lazy" decoding="async"><span>Geneg</span></div>
+            <div class="exp-card"><img src="img/heaven.jpg" class="imgExperiencia" alt="Heaven" loading="lazy" decoding="async"><span>Heaven</span></div>
+            <div class="exp-card"><img src="img/mompresa.png" class="imgExperiencia" alt="Mompresa" loading="lazy" decoding="async"><span>Mompresa</span></div>
+        </div>
+    </section>
 
-/* BLOQUE DE APORTE EN OFICINA */
-.pillars-box {
-    max-width: 1080px;
-    margin: 54px auto 0;
-    background: linear-gradient(135deg, #ffffff 0%, #f1f7fc 100%);
-    border: 1px solid #dbe6f0;
-    border-left: 4px solid #0284c7;
-    border-radius: 16px;
-    padding: 32px 36px;
-    box-shadow: 0 12px 28px rgba(15, 28, 46, 0.05);
-}
-.pillars-box h3 {
-    margin: 0 0 22px;
-    font-size: 20px;
-    font-weight: 700;
-    color: var(--primary);
-}
-.pillars-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 20px;
-}
-.pillar-item {
-    display: flex;
-    align-items: flex-start;
-    gap: 12px;
-    background: rgba(255, 255, 255, 0.72);
-    padding: 14px;
-    border-radius: 12px;
-    border: 1px solid #e6eef5;
-}
-.pillar-item i {
-    color: #10b981;
-    font-size: 18px;
-    margin-top: 2px;
-}
-.pillar-item strong {
-    display: block;
-    font-family: var(--font-display);
-    color: var(--primary);
-    font-size: 14.5px;
-    margin-bottom: 3px;
-}
-.pillar-item span {
-    display: block;
-    color: var(--text-muted);
-    font-size: 13.2px;
-    line-height: 1.5;
-}
+    <section id="capitulo-5" class="contact-section">
+        <div class="contact-container">
+            <h2>Contacto Directo</h2>
+            <hr class="separator">
+            <p class="contact-lead">
+                Soledad / Barranquilla, Atlántico &bull; Celular: <strong>300 186 5445</strong> &bull; Modalidad presencial, híbrida o remota.
+            </p>
+            <div class="email-display">
+                <i class="fa fa-envelope"></i>
+                <a id="correo-contacto" href="mailto:almerap17@gmail.com">almerap17@gmail.com</a>
+            </div>
+            <div class="roles-container">
+                <label for="mis-cargos">Perfiles de Interés:</label>
+                <select id="mis-cargos" class="form-control-select">
+                    <option value="">-- Selecciona un perfil profesional --</option>
+                    <option value="Soporte TI y Sistemas">Soporte TI y Sistemas</option>
+                    <option value="Auxiliar de Sistemas y Mesa de Ayuda">Auxiliar de Sistemas y Mesa de Ayuda</option>
+                    <option value="Analista de Sistemas y Procesos">Analista de Sistemas y Procesos</option>
+                    <option value="Automatización con IA y Gestión Digital">Automatización con IA y Gestión Digital</option>
+                    <option value="Calidad de Datos, Reportes y Excel">Calidad de Datos, Reportes y Excel</option>
+                    <option value="Gestión y Control Documental">Gestión y Control Documental</option>
+                    <option value="Operaciones Digitales y Herramientas de Oficina">Operaciones Digitales y Herramientas de Oficina</option>
+                </select>
+                <p id="rol-seleccionado-msg" class="rol-feedback"></p>
+            </div>
+        </div>
+    </section>
 
-/* HABILIDADES INTERACTIVAS */
-.skill-tabs {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin: 30px auto 34px;
-    max-width: 960px;
-}
-.skill-tab {
-    background: rgba(255, 255, 255, 0.06);
-    color: #e2e8f0;
-    border: 1px solid rgba(148, 163, 184, 0.25);
-    padding: 9px 18px;
-    border-radius: 999px;
-    font-family: var(--font-display);
-    font-size: 13px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: var(--transition);
-}
-.skill-tab:hover {
-    border-color: var(--accent-cyan);
-    color: var(--white);
-}
-.skill-tab.activo {
-    background: linear-gradient(135deg, #22d397 0%, #10b981 100%);
-    border-color: transparent;
-    color: #061812;
-    font-weight: 700;
-}
-.skills-categories-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 22px;
-    max-width: 1120px;
-    margin: 0 auto;
-    text-align: left;
-}
-.skill-group-card {
-    background: rgba(255, 255, 255, 0.04);
-    border: 1px solid rgba(148, 163, 184, 0.16);
-    border-radius: 16px;
-    padding: 26px;
-    transition: var(--transition);
-}
-.skill-group-card:hover {
-    border-color: rgba(56, 189, 248, 0.5);
-    transform: translateY(-4px);
-    box-shadow: 0 14px 30px rgba(2, 8, 20, 0.35);
-}
-.skill-group-card.oculto { display: none; }
-.skill-group-card h3 {
-    margin: 0 0 14px;
-    font-size: 16.5px;
-    font-weight: 700;
-    color: #6ee7b7;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
-.skill-group-note {
-    font-size: 13px;
-    color: #cbd5e1;
-    margin: 0 0 12px;
-    line-height: 1.5;
-}
-.skill-group-card ul {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-}
-.skill-group-card li {
-    position: relative;
-    padding-left: 16px;
-    margin-bottom: 10px;
-    font-size: 14px;
-    color: #e2e8f0;
-    line-height: 1.5;
-}
-.skill-group-card li:last-child { margin-bottom: 0; }
-.skill-group-card li::before {
-    content: "•";
-    position: absolute;
-    left: 0;
-    color: var(--accent-cyan);
-    font-weight: bold;
-}
+    <footer class="main-footer">
+        <p>Almer De Jesús Acuña Padilla &mdash; Ingeniero de Sistemas | Soporte TI, Sistemas y Automatización con IA. &copy; 2027. Soledad / Barranquilla, Colombia.</p>
+    </footer>
 
-/* PORTAFOLIO */
-.contenedor {
-    max-width: 1220px;
-    margin: 0 auto;
-    padding: 84px 20px;
-}
-.portfolio-subtitle {
-    max-width: 720px;
-    margin: 0 auto 24px;
-    color: var(--text-muted);
-    font-size: 16.5px;
-}
-.categorias {
-    text-align: center;
-    margin-bottom: 36px;
-}
-.categorias a {
-    margin: 5px 6px;
-    text-decoration: none;
-    color: #475569;
-    font-family: var(--font-display);
-    font-weight: 600;
-    font-size: 13.5px;
-    padding: 8px 18px;
-    border-radius: 999px;
-    background: var(--white);
-    border: 1px solid #dce5ee;
-    display: inline-block;
-    transition: var(--transition);
-}
-.categorias a:hover {
-    border-color: #0284c7;
-    color: var(--primary);
-}
-.categorias a.activo {
-    background: linear-gradient(135deg, #22d397 0%, #10b981 100%);
-    border-color: transparent;
-    color: #061812;
-    font-weight: 700;
-}
-.grid {
-    margin: 0 auto;
-    width: 100%;
-    position: relative;
-    opacity: 0;
-    transition: opacity 0.35s ease-in;
-}
-.grid.imagenes-cargadas { opacity: 1; }
-.item { width: 25%; padding: 10px; display: block; }
-.item-contenido {
-    position: relative;
-    border-radius: 14px;
-    overflow: hidden;
-    box-shadow: 0 10px 26px rgba(15, 28, 46, 0.08);
-    background: var(--white);
-    border: 1px solid #e2e8f0;
-    transition: var(--transition);
-}
-.item-contenido:hover { border-color: rgba(56, 189, 248, 0.55); }
-.item-contenido img {
-    width: 100%;
-    height: 210px;
-    object-fit: cover;
-    cursor: pointer;
-    transition: 0.4s ease;
-    display: block;
-}
-.item-contenido:hover img { transform: scale(1.04); }
-.item-tag {
-    position: absolute;
-    bottom: 10px;
-    left: 10px;
-    background: rgba(11, 20, 34, 0.88);
-    backdrop-filter: blur(6px);
-    color: #f8fafc;
-    font-family: var(--font-mono);
-    font-size: 10.5px;
-    font-weight: 500;
-    padding: 4px 10px;
-    border-radius: 8px;
-    border: 1px solid rgba(125, 211, 252, 0.25);
-    pointer-events: none;
-}
-.video-container {
-    position: relative;
-    background: #060c16;
-    line-height: 0;
-    cursor: pointer;
-}
-.portfolio-video {
-    width: 100%;
-    height: 210px;
-    object-fit: cover;
-    display: block;
-    filter: brightness(0.86);
-    transition: var(--transition);
-}
-.item-contenido:hover .portfolio-video { filter: brightness(1); }
+    <script src="js/main.js"></script>
+    <script src="https://unpkg.com/muuri@0.8.0/dist/muuri.min.js"></script>
+    <script src="js/portafolio.js"></script>
 
-/* OVERLAY */
-.overlay {
-    position: fixed;
-    inset: 0;
-    background: rgba(5, 10, 19, 0.94);
-    backdrop-filter: blur(8px);
-    width: 100%;
-    height: 100vh;
-    z-index: 2000;
-    display: none;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    padding: 24px;
-}
-.overlay.activo { display: flex; }
-.contenedor-img {
-    position: relative;
-    max-width: 900px;
-    max-height: 78vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-.overlay img,
-.overlay video {
-    max-width: 100%;
-    max-height: 75vh;
-    border-radius: 12px;
-    object-fit: contain;
-    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
-}
-.overlay .descripcion {
-    color: #f1f5f9;
-    margin-top: 18px;
-    text-align: center;
-    max-width: 680px;
-    font-size: 16px;
-}
-#btn-cerrar-popup {
-    position: absolute;
-    top: -42px;
-    right: 0;
-    font-size: 28px;
-    color: var(--white);
-    border: none;
-    background: none;
-    cursor: pointer;
-}
+    <script>
+        (function () {
+            const hamburger = document.getElementById('hamburger');
+            const menu = document.getElementById('menu-principal');
+            const menuLinks = document.querySelectorAll('.menu-principal a');
+            const selectRol = document.getElementById('mis-cargos');
+            const correoLink = document.getElementById('correo-contacto');
+            const rolMsg = document.getElementById('rol-seleccionado-msg');
 
-/* EXPERIENCIA */
-.experience-grid {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 26px;
-    margin-top: 44px;
-}
-.exp-card {
-    background: #f8fafc;
-    border: 1px solid #e2e8f0;
-    border-radius: 14px;
-    padding: 20px 24px;
-    width: 210px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    transition: var(--transition);
-}
-.exp-card:hover {
-    border-color: rgba(56, 189, 248, 0.55);
-    transform: translateY(-4px);
-    box-shadow: 0 12px 24px rgba(15, 28, 46, 0.08);
-}
-.exp-card span {
-    font-family: var(--font-display);
-    font-size: 13.5px;
-    font-weight: 700;
-    color: var(--primary);
-}
-.imgExperiencia {
-    max-width: 130px;
-    max-height: 64px;
-    object-fit: contain;
-    filter: grayscale(100%);
-    opacity: 0.75;
-    transition: 0.35s;
-}
-.exp-card:hover .imgExperiencia {
-    filter: grayscale(0%);
-    opacity: 1;
-}
+            if (hamburger && menu) {
+                hamburger.addEventListener('click', () => {
+                    hamburger.classList.toggle('active');
+                    menu.classList.toggle('active');
+                    document.body.style.overflow = menu.classList.contains('active') ? 'hidden' : 'auto';
+                });
 
-/* CONTACTO */
-.contact-section {
-    background: radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.14), transparent 55%),
-                #060c16;
-    padding: 92px 20px;
-    color: var(--white);
-    text-align: center;
-}
-.contact-container {
-    max-width: 680px;
-    margin: 0 auto;
-    background: rgba(15, 27, 46, 0.72);
-    padding: 44px 36px;
-    border-radius: 22px;
-    border: 1px solid rgba(125, 211, 252, 0.2);
-    backdrop-filter: blur(16px);
-    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
-}
-.contact-lead {
-    color: #cbd5e1;
-    font-size: 15.5px;
-    max-width: 540px;
-    margin: 0 auto 24px;
-}
-.email-display {
-    margin: 24px 0 30px;
-    padding: 18px 22px;
-    background: linear-gradient(135deg, #22d397 0%, #10b981 100%);
-    border-radius: 14px;
-    box-shadow: 0 12px 30px rgba(16, 185, 129, 0.32);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-}
-.email-display a {
-    color: #051610;
-    text-decoration: none;
-    font-family: var(--font-display);
-    font-size: clamp(17px, 4.2vw, 22px);
-    font-weight: 800;
-}
-.roles-container label {
-    font-family: var(--font-display);
-    font-size: 14px;
-    color: #e2e8f0;
-    font-weight: 600;
-}
-.form-control-select {
-    width: 100%;
-    padding: 14px 16px;
-    background: #0d192c;
-    color: var(--white);
-    color-scheme: dark;
-    border: 1.5px solid rgba(56, 189, 248, 0.55);
-    border-radius: 12px;
-    font-family: var(--font-body);
-    font-size: 15px;
-    margin-top: 10px;
-}
-.form-control-select option {
-    background-color: #0d192c;
-    color: var(--white);
-}
-.rol-feedback {
-    margin: 12px 0 0;
-    font-family: var(--font-mono);
-    font-size: 12.5px;
-    color: #6ee7b7;
-    min-height: 18px;
-}
+                menuLinks.forEach(link => {
+                    link.addEventListener('click', () => {
+                        hamburger.classList.remove('active');
+                        menu.classList.remove('active');
+                        document.body.style.overflow = 'auto';
+                    });
+                });
+            }
 
-/* FOOTER */
-.main-footer {
-    background: #040811;
-    color: #94a3b8;
-    padding: 36px 20px;
-    text-align: center;
-    font-size: 13.5px;
-    border-top: 1px solid rgba(148, 163, 184, 0.14);
-}
+            if (selectRol && correoLink) {
+                selectRol.addEventListener('change', (e) => {
+                    const rol = e.target.value;
+                    if (rol) {
+                        const asunto = encodeURIComponent(`Contacto por perfil: ${rol} - Almer De Jesús Acuña Padilla`);
+                        correoLink.href = `mailto:almerap17@gmail.com?subject=${asunto}`;
+                        if (rolMsg) rolMsg.textContent = `Listo para contacto enfocado en: ${rol}`;
+                    } else {
+                        correoLink.href = 'mailto:almerap17@gmail.com';
+                        if (rolMsg) rolMsg.textContent = '';
+                    }
+                });
+            }
+        })();
+    </script>
 
-/* MENÚ MÓVIL */
-.hamburger {
-    display: none;
-    cursor: pointer;
-    background: none;
-    border: none;
-    padding: 10px;
-    z-index: 1100;
-}
-.hamburger span {
-    display: block;
-    width: 28px;
-    height: 3px;
-    background: var(--white);
-    margin: 5px 0;
-    transition: 0.4s;
-}
+    <button type="button" class="ir-arriba" aria-label="Subir al inicio">
+        <i class="fa fa-arrow-up"></i>
+    </button>
 
-@media (min-width: 1200px) {
-    .card-personal { width: calc(25% - 20px); }
-}
-
-@media (max-width: 1024px) {
-    .item { width: 33.33%; }
-}
-
-@media (max-width: 768px) {
-    .hamburger { display: block; position: absolute; right: 20px; top: 15px; }
-    .menu-principal {
-        position: fixed;
-        inset: 0;
-        width: 100%;
-        height: 100vh;
-        background: var(--menu-bg);
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        clip-path: circle(0% at 90% 5%);
-        transition: 0.6s;
-        z-index: 1050;
-    }
-    .menu-principal.active { clip-path: circle(150% at 90% 5%); }
-    .menu-principal a { font-size: 20px; margin: 12px 0; padding: 10px 18px; }
-
-    .hero-section {
-        min-height: 62vh;
-        padding: 52px 0;
-    }
-    .hero-content {
-        margin: 0 5%;
-        width: 90%;
-        padding: 8px 0 8px 20px;
-        text-align: left;
-    }
-    .hero-cta a {
-        flex: 1 1 auto;
-        justify-content: center;
-    }
-
-    .item { width: 50%; }
-    .card-personal { width: 100%; max-width: 360px; }
-    .pillars-box { padding: 24px 20px; }
-}
-
-@media (max-width: 480px) {
-    .item { width: 100%; }
-    .container-section { padding: 68px 5%; }
-    .contact-container { padding: 30px 20px; }
-}
-
-/* BOTÓN SUBIR ARRIBA */
-.ir-arriba {
-    position: fixed;
-    bottom: 24px;
-    right: 24px;
-    width: 46px;
-    height: 46px;
-    border-radius: 50%;
-    border: 1px solid rgba(125, 211, 252, 0.35);
-    background: linear-gradient(135deg, #22d397 0%, #38bdf8 100%);
-    color: #051610;
-    font-size: 17px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    z-index: 1500;
-    box-shadow: 0 12px 26px rgba(16, 185, 129, 0.35);
-    transition: var(--transition);
-}
-.ir-arriba:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 16px 32px rgba(56, 189, 248, 0.45);
-    color: #04120d;
-}
-@media (max-width: 480px) {
-    .ir-arriba {
-        bottom: 18px;
-        right: 18px;
-        width: 42px;
-        height: 42px;
-        font-size: 15px;
-    }
-}
+    <script src="js/arriba.js"></script>
+</body>
+</html>
