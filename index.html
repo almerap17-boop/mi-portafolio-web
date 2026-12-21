@@ -21,17 +21,6 @@
         .item { display: block; position: absolute; z-index: 1; }
         .item.muuri-item-hidden { z-index: 0; }
         .descripcion b { color: #38e89c; font-weight: 700; }
-        .hero-stack-line {
-            margin-top: 16px;
-            padding: 10px 14px;
-            border-radius: 10px;
-            background: rgba(8, 17, 32, 0.78);
-            border: 1px solid rgba(125, 211, 252, 0.28);
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 12px;
-            color: #e2ecf5;
-            line-height: 1.5;
-        }
     </style>
 </head>
 <body>
@@ -62,20 +51,19 @@
 
         <section class="hero-content" aria-label="Presentación profesional">
             <span class="hero-kicker hero-stagger hero-stagger-1">
-                <i class="fa fa-microchip"></i> Soledad / Barranquilla, Atlántico &bull; Remoto / Presencial
+                <i class="fa fa-microchip"></i> Soledad / Barranquilla &bull; Remoto o presencial
             </span>
             <h1 class="hero-stagger hero-stagger-2">Ingeniero de Sistemas</h1>
             <p class="hero-lead hero-stagger hero-stagger-3">
-                Soporte TI, Sistemas y Automatización con IA &bull; Gestión Operativa y Bases de Datos.
+                Soporte TI, sistemas, bases de datos y automatización con IA.
             </p>
-            <div class="hero-badges hero-stagger hero-stagger-4">
-                <span><i class="fa fa-cogs"></i> Soporte &amp; Sistemas</span>
-                <span><i class="fa fa-magic"></i> IA &amp; Automatización</span>
-                <span><i class="fa fa-folder-open"></i> Gestión Documental</span>
-                <span><i class="fa fa-shield"></i> Datos &amp; Continuidad</span>
-            </div>
-            <div class="hero-stack-line hero-stagger hero-stagger-4" aria-label="Stack tecnológico">
-                WordPress | PHP | SQL | HTML5 | CSS3 | JS | TypeScript | Excel Avanzado | IA Generativa | Prompts | Bots | Automatización | Soporte TI | Gestión Documental | Bases de Datos | Git/GitHub | cPanel | Zoho Mail | APIs
+            <div class="hero-cta hero-stagger hero-stagger-4">
+                <a href="#capitulo-3" class="btn-hero-primary">
+                    <i class="fa fa-folder-open"></i> Ver proyectos
+                </a>
+                <a href="#capitulo-5" class="btn-hero-secondary">
+                    <i class="fa fa-envelope"></i> Contacto
+                </a>
             </div>
         </section>
     </header>
@@ -89,8 +77,8 @@
                 Ingeniero de Sistemas y Tecnólogo ADSI enfocado en soporte técnico y de sistemas, mesa de ayuda,
                 administración de sistemas internos, control y calidad de bases de datos, gestión documental,
                 seguimiento de procesos, digitación y gestión administrativa. Rápida adaptación, orden, precisión y
-                facilidad para enseñar. Manejo práctico de Excel, IA aplicada, ingeniería de prompts, creación de bots y
-                automatización de procesos en entornos presenciales o remotos.
+                facilidad para enseñar. Manejo práctico de Excel Avanzado, herramientas de oficina, IA aplicada,
+                ingeniería de prompts, creación de bots y automatización de procesos en entornos presenciales o remotos.
             </p>
         </div>
 
@@ -121,7 +109,7 @@
                     <img src="img/ia_brain.jpg" alt="Automatización e IA" loading="lazy" decoding="async">
                 </div>
                 <h4>IA Aplicada</h4>
-                <p>Ingeniería de prompts, asistentes/bots y automatización para reducir tiempos operativos.</p>
+                <p>Ingeniería de prompts, asistentes y automatización para reducir tiempos operativos.</p>
             </div>
         </div>
 
@@ -146,7 +134,7 @@
                     <i class="fa fa-check-circle"></i>
                     <div>
                         <strong>Automatización con IA</strong>
-                        <span>Estandarización de flujos, prompts técnicos y bots de apoyo operativo.</span>
+                        <span>Estandarización de flujos, prompts técnicos y asistentes de apoyo operativo.</span>
                     </div>
                 </div>
                 <div class="pillar-item">
@@ -164,20 +152,20 @@
         <h2>Mis Habilidades y Herramientas</h2>
         <hr class="separator">
         <p class="description-text light-muted">
-            Stack técnico y operativo sincronizado con mi hoja de vida para soporte TI, datos, web y automatización.
+            Capacidades técnicas, soporte TI, bases de datos, herramientas de oficina y automatización alineadas con mi hoja de vida.
         </p>
 
         <div class="skill-tabs" id="skill-tabs" role="tablist" aria-label="Categorías de habilidades">
-            <button type="button" class="skill-tab activo" data-skill-cat="all">Todas</button>
-            <button type="button" class="skill-tab" data-skill-cat="cloud-apis">Soporte TI, Cloud &amp; APIs</button>
-            <button type="button" class="skill-tab" data-skill-cat="entornos-datos">Datos, Procesos &amp; Web</button>
-            <button type="button" class="skill-tab" data-skill-cat="ia-diseno">Ofimática, IA &amp; E-commerce</button>
-            <button type="button" class="skill-tab" data-skill-cat="redes-correo">Correo &amp; Comunicación</button>
+            <button type="button" class="skill-tab activo" data-skill-cat="all" aria-selected="true">Todas</button>
+            <button type="button" class="skill-tab" data-skill-cat="soporte-nube" aria-selected="false">Soporte TI, Nube y APIs</button>
+            <button type="button" class="skill-tab" data-skill-cat="datos-web" aria-selected="false">Datos, Procesos y Web</button>
+            <button type="button" class="skill-tab" data-skill-cat="ia-ofimatica" aria-selected="false">Ofimática, IA y Comercio Electrónico</button>
+            <button type="button" class="skill-tab" data-skill-cat="correo-comunicacion" aria-selected="false">Correo y Comunicación</button>
         </div>
 
         <div class="skills-categories-grid" id="skills-categories-grid">
-            <div class="skill-group-card" data-skill-cat="cloud-apis">
-                <h3><i class="fa fa-code-fork"></i> Soporte TI, Cloud &amp; APIs</h3>
+            <div class="skill-group-card" data-skill-cat="soporte-nube">
+                <h3><i class="fa fa-code-fork"></i> Soporte TI, Nube y APIs</h3>
                 <ul>
                     <li>Soporte TI, soporte técnico, atención de incidencias, mesa de ayuda y apoyo a usuarios</li>
                     <li>Git y GitHub (repositorios y control de versiones)</li>
@@ -188,8 +176,8 @@
                 </ul>
             </div>
 
-            <div class="skill-group-card" data-skill-cat="entornos-datos">
-                <h3><i class="fa fa-laptop"></i> Datos, Procesos &amp; Web</h3>
+            <div class="skill-group-card" data-skill-cat="datos-web">
+                <h3><i class="fa fa-laptop"></i> Datos, Procesos y Web</h3>
                 <ul>
                     <li>Calidad de datos, validación, digitación, gestión documental y seguimiento de procesos</li>
                     <li>Algoritmos, prototipos y resolución de problemas matemáticos y de cálculo</li>
@@ -199,23 +187,23 @@
                 </ul>
             </div>
 
-            <div class="skill-group-card" data-skill-cat="ia-diseno">
-                <h3><i class="fa fa-magic"></i> Ofimática, IA &amp; E-commerce</h3>
+            <div class="skill-group-card" data-skill-cat="ia-ofimatica">
+                <h3><i class="fa fa-magic"></i> Ofimática, IA y Comercio Electrónico</h3>
                 <ul>
-                    <li>Excel Avanzado (fórmulas, macros, filtros, reportes operativos y control)</li>
-                    <li>IA Generativa, Ingeniería de Prompts, Bots y Automatización de procesos</li>
+                    <li>Excel Avanzado (fórmulas, macros, filtros, reportes operativos y control) y herramientas de oficina</li>
+                    <li>IA Generativa, Ingeniería de Prompts, asistentes y automatización de procesos</li>
                     <li>Tiendas virtuales: WordPress/WooCommerce, Shopify y PrestaShop</li>
-                    <li>Publicación en Google Play Store (NeoCountries) y diseño técnico en Canva</li>
+                    <li>Publicación en Google Play Store (NeoCountries) y diseño de apoyo en Canva</li>
                 </ul>
             </div>
 
-            <div class="skill-group-card" data-skill-cat="redes-correo">
-                <h3><i class="fa fa-share-alt"></i> Correo &amp; Comunicación</h3>
+            <div class="skill-group-card" data-skill-cat="correo-comunicacion">
+                <h3><i class="fa fa-share-alt"></i> Correo y Comunicación</h3>
                 <p class="skill-group-note">Canales de operación, documentación y divulgación técnica:</p>
                 <ul>
                     <li>Zoho Mail, Gmail, Outlook y Hotmail</li>
                     <li>Reportes y coordinación técnica con equipos y clientes</li>
-                    <li>Divulgación en Cyber Pronto y Function AI</li>
+                    <li>Divulgación tecnológica en Cyber Pronto</li>
                 </ul>
             </div>
         </div>
@@ -230,22 +218,22 @@
             <div class="categorias" id="categorias">
                 <a href="#" class="activo" data-categoria="todos">Todos</a>
                 <a href="#" data-categoria="webs">Webs</a>
-                <a href="#" data-categoria="blogs">Blogs Tech</a>
-                <a href="#" data-categoria="programas">Software &amp; BD</a>
-                <a href="#" data-categoria="apps">Apps</a>
-                <a href="#" data-categoria="ia">IA &amp; TS</a>
+                <a href="#" data-categoria="blogs">Blog</a>
+                <a href="#" data-categoria="programas">Software y BD</a>
+                <a href="#" data-categoria="apps">Aplicaciones</a>
+                <a href="#" data-categoria="ia">IA y Web</a>
                 <a href="#" data-categoria="certificados">Certificados</a>
             </div>
         </header>
 
         <section class="grid" id="grid">
 
-            <div class="item" data-categoria="ia" data-descripcion="<b>Frutyork</b>: Catálogo y plataforma interactiva de jugos y pulpas naturales con filtros, fichas técnicas PDF y contacto directo (IA + TypeScript / .tsx).">
+            <div class="item" data-categoria="ia" data-descripcion="<b>Frutyork</b>: Catálogo y plataforma interactiva de jugos y pulpas naturales con filtros, fichas técnicas en PDF y contacto directo (IA y TypeScript / .tsx).">
                 <div class="item-contenido video-container">
                     <video autoplay muted loop playsinline preload="metadata" class="portfolio-video">
                         <source src="video/frutyork.mp4" type="video/mp4">
                     </video>
-                    <span class="item-tag">Frutyork &bull; IA + TS / .tsx</span>
+                    <span class="item-tag">Frutyork &bull; IA y Web</span>
                 </div>
             </div>
 
@@ -258,7 +246,7 @@
             <div class="item" data-categoria="apps" data-descripcion="<b>AlmerBot</b>: Asistente inteligente personalizado para consultas y apoyo operativo.">
                 <div class="item-contenido">
                     <img src="img/almerbot.jpg" alt="AlmerBot" loading="lazy" decoding="async">
-                    <span class="item-tag">App / Asistente</span>
+                    <span class="item-tag">Asistente</span>
                 </div>
             </div>
             <div class="item" data-categoria="apps" data-descripcion="<b>Aplicación Móvil v1</b>: Diseño e implementación de interfaz móvil.">
@@ -276,7 +264,7 @@
 
             <div class="item" data-categoria="webs" data-descripcion="<b>Proserin</b>: Maquetación, presencia web y apoyo digital empresarial.">
                 <div class="item-contenido">
-                    <img src="img/proserin_landing.jpg" alt="Proserin Landing" loading="lazy" decoding="async">
+                    <img src="img/proserin_landing.jpg" alt="Proserin" loading="lazy" decoding="async">
                     <span class="item-tag">Corporativo</span>
                 </div>
             </div>
@@ -360,16 +348,10 @@
                 </div>
             </div>
 
-            <div class="item" data-categoria="blogs" data-descripcion="<b>Cyber Pronto</b>: Contenidos sobre tecnología, ciberseguridad y herramientas digitales.">
+            <div class="item" data-categoria="blogs" data-descripcion="<b>Cyber Pronto</b>: Blog propio sobre tecnología, ciberseguridad y herramientas digitales.">
                 <div class="item-contenido">
                     <img src="img/cyber_pronto.jpg" alt="Cyber Pronto" loading="lazy" decoding="async">
-                    <span class="item-tag">Blog Tech</span>
-                </div>
-            </div>
-            <div class="item" data-categoria="blogs" data-descripcion="<b>Function AI</b>: Exploración y divulgación sobre Inteligencia Artificial.">
-                <div class="item-contenido">
-                    <img src="img/function_ai.jpg" alt="Function AI" loading="lazy" decoding="async">
-                    <span class="item-tag">Blog IA</span>
+                    <span class="item-tag">Blog Tecnológico</span>
                 </div>
             </div>
 
@@ -433,9 +415,9 @@
                     <span class="item-tag">Web</span>
                 </div>
             </div>
-            <div class="item" data-categoria="certificados" data-descripcion="<b>Fundamentos de Desarrollo de Apps Móviles</b>: Seminario académico (60 h).">
+            <div class="item" data-categoria="certificados" data-descripcion="<b>Fundamentos de Desarrollo de Aplicaciones Móviles</b>: Seminario académico (60 h).">
                 <div class="item-contenido">
-                    <img src="img/fundamentos_de_desarrollo_apps.jpg" alt="Fundamentos de Desarrollo de Apps Móviles" loading="lazy" decoding="async">
+                    <img src="img/fundamentos_de_desarrollo_apps.jpg" alt="Fundamentos de Desarrollo de Aplicaciones Móviles" loading="lazy" decoding="async">
                     <span class="item-tag">Móvil</span>
                 </div>
             </div>
@@ -494,9 +476,9 @@
                     <option value="Auxiliar de Sistemas y Mesa de Ayuda">Auxiliar de Sistemas y Mesa de Ayuda</option>
                     <option value="Analista de Sistemas y Procesos">Analista de Sistemas y Procesos</option>
                     <option value="Automatización con IA y Gestión Digital">Automatización con IA y Gestión Digital</option>
-                    <option value="Calidad de Datos, Reportes y Excel">Calidad de Datos, Reportes y Excel</option>
+                    <option value="Calidad de Datos, Reportes y Excel Avanzado">Calidad de Datos, Reportes y Excel Avanzado</option>
                     <option value="Gestión y Control Documental">Gestión y Control Documental</option>
-                    <option value="Operaciones Digitales y Herramientas Ofimáticas">Operaciones Digitales y Herramientas Ofimáticas</option>
+                    <option value="Operaciones Digitales y Herramientas de Oficina">Operaciones Digitales y Herramientas de Oficina</option>
                 </select>
                 <p id="rol-seleccionado-msg" class="rol-feedback"></p>
             </div>
