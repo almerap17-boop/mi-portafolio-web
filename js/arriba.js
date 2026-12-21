@@ -1,32 +1,27 @@
 /* ==========================================================
    SISTEMA DE RETORNO (SCROLL TO TOP) - NIVEL SENIOR
-   Optimización: Animación Fluida y Control de Opacidad
+   OptimizaciÃ³n: AnimaciÃ³n Fluida y Control de Opacidad
    ========================================================== */
 
-$(document).ready(function(){
+$(function () {
+    const $btn = $('.ir-arriba');
+    if (!$btn.length) return;
 
-	// --- INICIALIZACIÓN ---
-	// Ocultamos el botón al cargar la página si estamos en el top
-	$('.ir-arriba').hide();
+    const actualizarVisibilidad = () => {
+        if ($(window).scrollTop() > 300) {
+            $btn.stop(true, true).fadeIn(250);
+        } else {
+            $btn.stop(true, true).fadeOut(250);
+        }
+    };
 
-	// --- LÓGICA DE VISIBILIDAD (SCROLL) ---
-	$(window).scroll(function(){
-		// Si el usuario baja más de 300px, mostramos el botón
-		if( $(this).scrollTop() > 300 ){
-			$('.ir-arriba').fadeIn(300); // Aparece suavemente
-		} else {
-			$('.ir-arriba').fadeOut(300); // Desaparece suavemente
-		}
-	});
+    $btn.hide();
+    actualizarVisibilidad();
 
-	// --- ACCIÓN DE RETORNO ---
-	$('.ir-arriba').click(function(e){
-		e.preventDefault(); // Evitamos saltos bruscos del navegador
+    $(window).on('scroll', actualizarVisibilidad);
 
-		// Animación Senior: Scroll suave hacia la posición 0
-		$('body, html').animate({
-			scrollTop: '0px'
-		}, 600); // 600ms es el estándar para una sensación premium
-	});
-
+    $btn.on('click', function (e) {
+        e.preventDefault();
+        $('html, body').stop(true).animate({ scrollTop: 0 }, 550);
+    });
 });
