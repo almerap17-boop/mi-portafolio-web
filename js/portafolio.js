@@ -26,19 +26,19 @@ window.addEventListener('load', () => {
     mostrarGrillaPortafolio();
     setTimeout(mostrarGrillaPortafolio, 250);
 
-    // Reacomodar automáticamente cuando termine de cargar cada imagen o video
+    // Reacomodar cuando termine de cargar cada imagen o video
     document.querySelectorAll('#grid img').forEach((img) => {
         if (!img.complete) {
-            img.addEventListener('load', mostrarGrillaPortafolio);
-            img.addEventListener('error', mostrarGrillaPortafolio);
+            img.addEventListener('load', mostrarGrillaPortafolio, { once: true });
+            img.addEventListener('error', mostrarGrillaPortafolio, { once: true });
         }
     });
 
     document.querySelectorAll('#grid video').forEach((vid) => {
-        vid.addEventListener('loadedmetadata', mostrarGrillaPortafolio);
+        vid.addEventListener('loadedmetadata', mostrarGrillaPortafolio, { once: true });
     });
 
-    // --- LÓGICA DE FILTRADO ---
+    // --- FILTRADO ---
     const enlaces = document.querySelectorAll('#categorias a');
     enlaces.forEach((elemento) => {
         elemento.addEventListener('click', (evento) => {
@@ -49,10 +49,10 @@ window.addEventListener('load', () => {
 
             const categoria = elemento.getAttribute('data-categoria');
 
-            if (categoria === 'todos') {
-                grid.filter('[data-categoria]');
+            if (!categoria || categoria === 'todos') {
+                grid.filter(() => true);
             } else {
-                grid.filter(`[data-categoria="${categoria}"]`);
+                grid.filter((item) => item.getElement().getAttribute('data-categoria') === categoria);
             }
 
             setTimeout(() => {
@@ -61,19 +61,22 @@ window.addEventListener('load', () => {
         });
     });
 
-    // --- LÓGICA DEL OVERLAY (LIGHTBOX PARA IMÁGENES Y VIDEO) ---
+    // --- OVERLAY (LIGHTBOX PARA IMÁGENES Y VIDEO) ---
     const overlay = document.getElementById('overlay');
     const contenedorImg = document.querySelector('#overlay .contenedor-img');
     const imgOverlay = document.querySelector('#overlay .contenedor-img img');
     const descOverlay = document.querySelector('#overlay .descripcion');
 
+    if (!overlay || !contenedorImg || !descOverlay) return;
+
     let videoOverlay = document.getElementById('overlay-video');
-    if (!videoOverlay && contenedorImg) {
+    if (!videoOverlay) {
         videoOverlay = document.createElement('video');
         videoOverlay.id = 'overlay-video';
         videoOverlay.controls = true;
         videoOverlay.autoplay = true;
         videoOverlay.loop = true;
+        videoOverlay.playsInline = true;
         videoOverlay.style.maxWidth = '100%';
         videoOverlay.style.maxHeight = '75vh';
         videoOverlay.style.borderRadius = '10px';
@@ -96,11 +99,9 @@ window.addEventListener('load', () => {
                 videoOverlay.style.display = 'block';
                 videoOverlay.play().catch(() => {});
             } else if (img && imgOverlay) {
-                if (videoOverlay) {
-                    videoOverlay.pause();
-                    videoOverlay.removeAttribute('src');
-                    videoOverlay.style.display = 'none';
-                }
+                videoOverlay.pause();
+                videoOverlay.removeAttribute('src');
+                videoOverlay.style.display = 'none';
                 imgOverlay.src = img.getAttribute('src');
                 imgOverlay.alt = img.getAttribute('alt') || 'Vista Previa';
                 imgOverlay.style.display = 'block';
@@ -128,7 +129,7 @@ window.addEventListener('load', () => {
     }
 
     overlay.addEventListener('click', (evento) => {
-        if (evento.target.id === 'overlay') {
+        if (evento.target === overlay) {
             cerrarPopup();
         }
     });
@@ -140,7 +141,11 @@ window.addEventListener('load', () => {
     });
 });
 
-// Forzar reacomodo al cambiar tamaño de ventana o giro de móvil
+// Reacomodo con debounce al cambiar tamaño de ventana o girar móvil
+let resizeTimer;
 window.addEventListener('resize', () => {
-    grid.refreshItems().layout();
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => {
+        grid.refreshItems().layout();
+    }, 150);
 });
