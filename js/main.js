@@ -3,33 +3,28 @@
    Navegación, filtro de habilidades y comportamiento de interfaz
    ========================================================== */
 
-$(document).ready(function () {
-    // Ajuste sutil de sombra al hacer scroll sin alterar la paleta de color
+$(function () {
+    const $nav = $('.navegacion');
+
     $(window).on('scroll', function () {
-        if ($(this).scrollTop() > 40) {
-            $('.navegacion').css('box-shadow', '0 6px 18px rgba(0, 0, 0, 0.25)');
-        } else {
-            $('.navegacion').css('box-shadow', '0 4px 12px rgba(0, 0, 0, 0.15)');
-        }
+        $nav.toggleClass('navegacion--scrolled', $(this).scrollTop() > 40);
     });
 
-    // Filtro interactivo de habilidades por categoría
     $('.skill-tab').on('click', function () {
-        const cat = $(this).data('skill-cat');
+        const $tab = $(this);
+        const cat = String($tab.data('skill-cat') || 'all');
 
-        $('.skill-tab').removeClass('activo');
-        $(this).addClass('activo');
+        $('.skill-tab').removeClass('activo').attr('aria-selected', 'false');
+        $tab.addClass('activo').attr('aria-selected', 'true');
 
         if (cat === 'all') {
             $('.skill-group-card').removeClass('oculto');
-        } else {
-            $('.skill-group-card').each(function () {
-                if ($(this).data('skill-cat') === cat) {
-                    $(this).removeClass('oculto');
-                } else {
-                    $(this).addClass('oculto');
-                }
-            });
+            return;
         }
+
+        $('.skill-group-card').each(function () {
+            const $card = $(this);
+            $card.toggleClass('oculto', String($card.data('skill-cat')) !== cat);
+        });
     });
 });
